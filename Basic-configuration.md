@@ -1,0 +1,32 @@
+##Basic configuration
+[[images/editor-basic-cfg.png]]
+
+Example:
+```xml
+<NotebookModel>HP ProBook 6465b</NotebookModel>
+<Author>Stefan Hirschmann</Author>
+<EcPollInterval>6000</EcPollInterval>
+<ReadWriteWords>false</ReadWriteWords>
+<CriticalTemperature>75</CriticalTemperature>
+```
+***
+######NotebookModel
+The notebook model as described in your BIOS.<br>
+You can get the model either via NBFC Config Editor (Windows) or via `sudo dmidecode | grep Product` (Linux).
+
+######Author
+The author of the config file.
+Enter whatever you want.
+
+######EcPollInterval
+How often NBFC polls the EC for changes (in milliseconds).<br>
+If this value is lower than 100, it will be ignored and instead be set to 100.
+
+######ReadWriteWords
+If `true`, NBFC will combine two 8bit registers to one 16bit register when reading or writing to the EC.<br>
+This does not apply for RegisterWriteConfigurations.<br>
+For most notebooks this should be set to `false`.
+
+######CriticalTemperature
+An integral temperature value in degree celsius.<br>
+If the temperature exceeds this threshold, NBFC will ignore all TemperatureThresholds and set the fan to 100% until the temperature drops below (CriticalTemperature - 15).

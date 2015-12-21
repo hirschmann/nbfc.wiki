@@ -1,0 +1,8 @@
+- [[Home]]
+- [[Structure of a NBFC config file]]
+	- [[Basic configuration]]
+	- [[Fan configuration]]
+		- [[Basic fan configuration]
+		- [[Temperature threshold]]
+		- [[Fan speed percentage override]]
+	- [[Register write configuration]]
