@@ -16,17 +16,17 @@ The author of the config file.
 Enter whatever you want.
 ***
 ######EcPollInterval
-How often NBFC polls the EC for changes (in milliseconds).<br>
-If this value is lower than 100, it will be ignored and instead be set to 100.
+Defines how often NBFC polls the EC for changes (in milliseconds).<br>
+If this value is below 100, it will be ignored and instead be set to 100.
 ***
 ######ReadWriteWords
 If `true`, NBFC will combine two 8bit registers to one 16bit register when reading or writing to the EC.<br>
-This does not apply for RegisterWriteConfigurations.<br>
+Does not apply for [[Register write configuration]]!<br>
 For most notebooks this should be set to `false`.
 ***
 ######CriticalTemperature
-An integral temperature value in degree celsius.<br>
-If the temperature exceeds this threshold, NBFC will ignore all TemperatureThresholds and set the fan to 100% until the temperature drops below (CriticalTemperature - 15).
+If the temperature exceeds this threshold, NBFC will ignore all [[Temperature threshold]] elements and set the fan to 100% until the temperature drops below (CriticalTemperature - 15).<br>
+Must be an integer (unit: degree Celsius).
 ***
 ####Screenshots
 [[images/editor-basic-cfg.png]]
