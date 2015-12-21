@@ -14,31 +14,31 @@ The register from which NBFC reads the fan speed.<br>
 Must be an integer between 0 and 255.
 
 Note: ReadRegister and WriteRegister mat be equal.
-
+***
 ######WriteRegister
 The register which NBFC uses to control the fan.<br>
 Must be an integer between 0 and 255.
-
+***
 ######MinSpeedValue
 The value which puts the fan to the lowest possible speed (usually this stops the fan).<br>
 Must be an integer between 0 and 255 (or 0 and 65535 if ReadWriteWord is `true`).
 
 Note: MinSpeedValue must not necessarily be smaller than MaxSpeedValue.
-
+***
 ######MaxSpeedValue
 The value which puts the fan to the highest possible speed.<br>
 Must be an integer between 0 and 255 (or 0 and 65535 if ReadWriteWord is `true`).
-
+***
 ######ResetRequired
 Defines if the EC should be reset before the service is shut down.
-
+***
 ######FanSpeedResetValue
 Defines the value which will be written to WriteRegsiter to reset the EC.<br>
 Must be an integer between 0 and 255 (or 0 and 65535 if ReadWriteWord is `true`).
-
+***
 ######FanDisplayName
 A name for the fan. Useful to differentiate between multiple fans.<br>
 If this element is empty, the fan gets a default name (e.g. Fan #1).
-
+***
 ####Screenshots
 [[images/editor-fan-cfg-basic.png]]

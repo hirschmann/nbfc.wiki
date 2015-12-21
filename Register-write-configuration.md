@@ -28,28 +28,28 @@ Defines when the value should be written.
 Options:
 - OnInitialization: writes the value once upon initialization
 - OnWriteFanSpeed: writes the value everytime the fan speed is set
-
+***
 ######Register
 The register which will be manipulated.<br>
 Must be an integer between 0 and 255.
-
+***
 ######Value
 The value which will be written.<br>
 Must be an integer between 0 and 255.
-
+***
 ######ResetRequired
 Defines if the register should be reset before the service is shut down.
-
+***
 ######ResetValue
 The value which will be written upon reset.
-
+***
 ######ResetWriteMode
 See WriteMode.
 Will only be applied on reset.
-
+***
 ######Description
 A short description of what effect the RegisterWriteConfiguration will have.
-
+***
 ####Screenshots
 [[images/editor-register-write-cfg.png]] 
 [[images/editor-register-write-cfg-edit.png]]
