@@ -22,12 +22,14 @@ Options:
 - And: performs a binary AND operation (register = register & value)
 - Or: performs a binary OR operation (register = register | value)
 
+***
 ######WriteOccasion
 Defines when the value should be written.
 
 Options:
 - OnInitialization: writes the value once upon initialization
 - OnWriteFanSpeed: writes the value everytime the fan speed is set
+
 ***
 ######Register
 The register which will be manipulated.<br>
