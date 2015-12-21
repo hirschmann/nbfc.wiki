@@ -46,7 +46,7 @@ Defines if the register should be reset before the service is shut down.
 The value which will be written upon reset.
 ***
 ######ResetWriteMode
-See WriteMode.
+See [[WriteMode|Register-write-configuration#writemode]].
 Will only be applied on reset.
 ***
 ######Description
