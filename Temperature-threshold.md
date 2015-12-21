@@ -11,11 +11,11 @@ Example:
 ***
 ######UpThreshold
 NBFC will select a TemperatureThreshold as soon as the temperature exceeds its UpThreshold.<br>
-Must be an integer.
+Must be an integer (unit: degree Celsius).
 ***
 ######DownThreshold
 NBFC will select the next lower threshold as soon as the temperature falls below the DownThreshold.<br>
-Must be an integer.
+Must be an integer (unit: degree Celsius).
 ***
 ######FanSpeed
 The fan speed in percent.<br>
