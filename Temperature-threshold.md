@@ -1,4 +1,3 @@
-##TemperatureThreshold
 Defines how fast the fan runs at different temperatures.
 
 [[images/editor-fan-cfg-thresholds.png]]

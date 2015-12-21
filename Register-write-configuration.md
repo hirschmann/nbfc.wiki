@@ -1,4 +1,3 @@
-##RegisterWriteConfiguration
 Allows to write to any EC register.
 
 [[images/editor-register-write-cfg.png]] 

@@ -1,4 +1,3 @@
-##Basic configuration
 [[images/editor-basic-cfg.png]]
 
 Example:

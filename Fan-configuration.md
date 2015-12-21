@@ -1,4 +1,3 @@
-##FanConfiguration
 Defines how NBFC controls a fan.
 
 A NBFC config file consists of 3 parts:

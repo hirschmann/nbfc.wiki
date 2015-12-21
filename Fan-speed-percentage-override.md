@@ -1,4 +1,3 @@
-##FanSpeedPercentageOverride
 Overrides the default algorithm to calculate fan speeds.
 
 [[images/editor-fan-cfg-overrides.png]]

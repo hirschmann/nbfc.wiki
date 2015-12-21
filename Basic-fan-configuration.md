@@ -1,4 +1,3 @@
-##Basic fan configuration
 [[images/editor-fan-cfg-basic.png]]
 
 Example:

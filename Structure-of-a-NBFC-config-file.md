@@ -1,4 +1,3 @@
-#Structure of a NBFC config file
 A NBFC config file consists of 3 parts:
 - [[Basic configuration]]
 - One or more [[Fan configuration]] elements
