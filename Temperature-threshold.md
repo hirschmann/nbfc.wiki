@@ -1,8 +1,5 @@
 Defines how fast the fan runs at different temperatures.
 
-[[images/editor-fan-cfg-thresholds.png]]
-[[images/editor-fan-cfg-thresholds-edit.png]]
-
 Example:
 ```xml
 <TemperatureThreshold>
@@ -23,3 +20,7 @@ Must be an integer.
 ######FanSpeed
 The fan speed in percent.<br>
 Must be a floating point number between 0 and 100.
+***
+####Screenshots
+[[images/editor-fan-cfg-thresholds.png]]
+[[images/editor-fan-cfg-thresholds-edit.png]]

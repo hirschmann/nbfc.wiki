@@ -1,8 +1,5 @@
 Allows to write to any EC register.
 
-[[images/editor-register-write-cfg.png]] 
-[[images/editor-register-write-cfg-edit.png]]
-
 Example:
 ```xml
 <RegisterWriteConfiguration>
@@ -52,3 +49,7 @@ Will only be applied on reset.
 
 ######Description
 A short description of what effect the RegisterWriteConfiguration will have.
+
+####Screenshots
+[[images/editor-register-write-cfg.png]] 
+[[images/editor-register-write-cfg-edit.png]]

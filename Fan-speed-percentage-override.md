@@ -1,8 +1,5 @@
 Overrides the default algorithm to calculate fan speeds.
 
-[[images/editor-fan-cfg-overrides.png]]
-[[images/editor-fan-cfg-overrides-edit.png]]
-
 Example:
 ```xml
 <FanSpeedPercentageOverride>
@@ -27,3 +24,7 @@ Options:
 - Read: if the value in the EC's ReadRegister is equal to FanSpeedValue, the corresponding percentage will not be calculated, but instead be set to FanSpeedPercentage
 - Write: if the target fan speed percentage is equal to FanSpeedPercentage, the corresponding value will not be calculated, but instead be set to FanSpeedValue.
 - ReadWrite: applies to both, read and write operations
+
+####Screenshots
+[[images/editor-fan-cfg-overrides.png]]
+[[images/editor-fan-cfg-overrides-edit.png]]
