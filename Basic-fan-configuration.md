@@ -13,7 +13,7 @@ Example:
 The register from which NBFC reads the fan speed.<br>
 Must be an integer between 0 and 255.
 
-Note: [[ReadRegister|Basic-fan-configuration#readregister]] and [[WriteRegisterBasic-fan-configuration#writeregister]] may be equal.
+Note: [[ReadRegister|Basic-fan-configuration#readregister]] and [[WriteRegister|Basic-fan-configuration#writeregister]] may be equal.
 ***
 ######WriteRegister
 The register which NBFC uses to control the fan.<br>
@@ -21,9 +21,9 @@ Must be an integer between 0 and 255.
 ***
 ######MinSpeedValue
 The value which puts the fan to the lowest possible speed (usually this stops the fan).<br>
-Must be an integer between 0 and 255 (or 0 and 65535 if [[Basic-configuration#readwritewords]] is `true`).
+Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is `true`).
 
-Note: [[MinSpeedValue|Basic-fan-configuration#minspeedvalue]] must not necessarily be smaller than [[MaxSpeedValue|Basic-fan-configuration#maxspeedvalue]].
+Note: [[MinSpeedValue|Basic-fan-configuration#minspeedvalue]] does not necessarily have to be smaller than [[MaxSpeedValue|Basic-fan-configuration#maxspeedvalue]].
 ***
 ######MaxSpeedValue
 The value which puts the fan to the highest possible speed.<br>
