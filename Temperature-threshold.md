@@ -1,6 +1,6 @@
 Defines how fast the fan runs at different temperatures.
 
-[[images/editor-fan-cfg-thresholds.png]] [[images/editor-fan-cfg-thresholds-edit.png]]
+[[images/editor-fan-cfg-thresholds.png]][[images/editor-fan-cfg-thresholds-edit.png]]
 
 Example:
 ```xml
