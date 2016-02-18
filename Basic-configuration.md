@@ -1,3 +1,5 @@
+[[images/editor-basic-cfg.png]]
+
 Example:
 ```xml
 <NotebookModel>HP ProBook 6465b</NotebookModel>
@@ -28,5 +30,3 @@ For most notebooks this should be set to `false`.
 If the temperature exceeds this threshold, NBFC will ignore all [[Temperature threshold]] elements and set the fan to 100% until the temperature drops below (CriticalTemperature - 15).<br>
 Must be an integer (unit: degree Celsius).
 ***
-####Screenshots
-[[images/editor-basic-cfg.png]]
