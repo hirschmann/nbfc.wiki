@@ -1,5 +1,7 @@
 Overrides the default algorithm to calculate fan speeds.
 
+[[images/editor-fan-cfg-overrides.png]] [[images/editor-fan-cfg-overrides-edit.png]]
+
 Example:
 ```xml
 <FanSpeedPercentageOverride>
@@ -26,6 +28,3 @@ Options:
 - ReadWrite: applies to both, read and write operations
 
 ***
-####Screenshots
-[[images/editor-fan-cfg-overrides.png]]
-[[images/editor-fan-cfg-overrides-edit.png]]
