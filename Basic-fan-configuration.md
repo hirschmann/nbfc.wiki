@@ -1,3 +1,5 @@
+[[images/editor-fan-cfg-basic.png]]
+
 Example:
 ```xml
 <ReadRegister>46</ReadRegister>
@@ -40,5 +42,3 @@ Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-c
 A name for the fan. Useful to differentiate between multiple fans.<br>
 If this element is empty, the fan gets a default name (e.g. Fan #1).
 ***
-####Screenshots
-[[images/editor-fan-cfg-basic.png]]
