@@ -29,7 +29,7 @@ Options:
 Defines when the value should be written.
 
 Options:
-- OnInitialization: writes the value once upon initialization
+- OnInitialization: writes the value once upon initialization [unclear when "upon initialization" occurs. Is it a) NBFC startup, b) NBFC service activation, c) application of a changed NBFC profile, d) all of the above, e) none of the above, f) other? Please clarify.]
 - OnWriteFanSpeed: writes the value everytime the fan speed is set
 
 ***
