@@ -1,9 +1,8 @@
-[Does NBFC support my notebook?](faq#Does-NBFC-support-my-notebook?)  
-[None of the existing configs works. Can you create one for my notebook?](faq#None-of-the-existing-configs-works.-Can-you-create-one-for-my-notebook?)  
-[Are there any known incompatibilities with NBFC?](faq#Are-there-any-known-incompatibilities-with-NBFC?)  
-[Why does NBFC stop working when I start a game?](faq#Why-does-NBFC-stop-working-when-I-start-a-game?)  
-[Can I get notified when a new version of NBFC is released?](faq#Can-I-get-notified-when-a-new-version-of-NBFC-is-released?)  
-<br>
+[Does NBFC support my notebook?](faq#Does-NBFC-support-my-notebook)  
+[None of the existing configs works. Can you create one for my notebook?](faq#None-of-the-existing-configs-works.-Can-you-create-one-for-my-notebook)  
+[Are there any known incompatibilities with NBFC?](faq#Are-there-any-known-incompatibilities-with-NBFC)  
+[Why does NBFC stop working when I start a game?](faq#Why-does-NBFC-stop-working-when-I-start-a-game)  
+[Can I get notified when a new version of NBFC is released?](faq#Can-I-get-notified-when-a-new-version-of-NBFC-is-released)  
 <br>
 ***
 
