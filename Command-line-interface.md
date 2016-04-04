@@ -6,10 +6,10 @@ Upon start the service will always load the last working settings, consisting of
 * selected config
 * fan speeds
 
-####Synopsis
+###Synopsis
 nbfc.exe [--version] [--help] &lt;command&gt; [&lt;args&gt;]
 
-####Commands
+###Commands
 **start**                    
 Start the service
 
@@ -41,28 +41,22 @@ _options:_
     -s, --speed <value>        Set fan speed (range: 0-100)
     -f, --fan <index>          Fan index (zero based)
 
-####Examples
-Show service and fan status:  
-`nbfc.exe status`  
+###Examples
+Show service and fan status: `nbfc.exe status`  
 -a option may be omitted.
-
-Show the status of the first fan:  
-`nbfc.exe status -f`  
+***
+Show the status of the first fan: `nbfc.exe status -f`  
 If no fan index is provided, it defaults to 0.
-
-Load and apply a config:  
-`nbfc.exe config -a "HP ProBook 6465b"`  
-The config name is the file name without extension.
-
-Set the speed of fan 0 to 50%:  
-`nbfc.exe set -s 50`  
+***
+Load and apply a config: `nbfc.exe config -a "HP ProBook 6465b"`  
+The config name is the filename without extension.
+***
+Set the speed of fan 0 to 50%: `nbfc.exe set -s 50`  
 If no fan index is provided, it defaults to 0.
-
-Set the speed of fan 1 to 50%:  
-`nbfc.exe set -f 1 -s 50`
-
-Set the speed of fan 0 to 'auto':  
-`nbfc.exe set -a`  
-Alternatively:  
-`nbfc.exe set 101`  
+***
+Set the speed of fan 1 to 50%: `nbfc.exe set -f 1 -s 50`
+***
+Set the speed of fan 0 to 'auto': `nbfc.exe set -a`  
+Alternatively: `nbfc.exe set 101`  
 If you try to set an invalid fan speed, the fan will be set to 'auto' instead.
+***
