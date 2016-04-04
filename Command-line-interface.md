@@ -1,5 +1,5 @@
 NBFC comes with a command line interface: _nbfc.exe_  
-It let's you configure and control the NoteBook FanControl service.
+It lets you configure and control the NoteBook FanControl service.
 
 Upon start the service will always load the last working settings, consisting of:
 * fan control service status (enabled/disabled)
