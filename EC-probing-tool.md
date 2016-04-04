@@ -18,7 +18,7 @@ Register range: 0-255
 
 **write** &lt;register&gt; &lt;value&gt; [-v|--verbose]  
 Write a value to a EC register.
-If the verbose option is set, also read and print the updated value.  
+If the _verbose_ option is set, also read and print the updated value.  
 Register range: 0-255  
 Value range: 0-255
  
