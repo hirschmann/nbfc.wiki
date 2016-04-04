@@ -43,7 +43,7 @@ _options:_
 
 ###Examples
 Show service and fan status: `nbfc.exe status`  
--a option may be omitted.
+The _all_ option may be omitted.
 ***
 Show the status of the first fan: `nbfc.exe status -f`  
 If no fan index is provided, it defaults to 0.
