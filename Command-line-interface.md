@@ -11,13 +11,13 @@ nbfc.exe [--version] [--help] &lt;command&gt; [&lt;args&gt;]
 
 ###Commands
 **start**                    
-Start the service
+Start the service.
 
 **stop**  
-Stop the service
+Stop the service.
 
 **status** [options]         
-Get the service status
+Get the service status.
   
 _options:_
     
@@ -26,14 +26,14 @@ _options:_
     -f, --fan [<index>]        Show fan status only (fan index is zero based)
 
 **config** [options]  
-List or apply existing configs
+List or apply existing configs.
 
 _options:_
 
     -a, --apply <cfg-name>     Load and apply a config
 
 **set** [options]  
-Set the fan speed
+Set the fan speed.
 
 _options:_
 
