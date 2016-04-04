@@ -23,7 +23,7 @@ Register range: 0-255
 Value range: 0-255
  
 ###Examples
-Dump all EC registers into a file: `ec-probe dump > dump.txt`
+Dump all EC registers into a file: `ec-probe.exe dump > dump.txt`
 ***
 Write 0xFF to register 123: `ec-probe.exe write 123 0xFF`  
 123 is interpreted as decimal number. 0xFF is interpreted as hexadecimal number.
