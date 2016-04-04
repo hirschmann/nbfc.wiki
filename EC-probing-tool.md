@@ -10,14 +10,17 @@ usage: ec-probe.exe [--version] [--help] &lt;command&gt; [&lt;args&gt;]
 
 ###Commands
 **dump**  
-Dump all registers that are present in EC memory as hexadecimal table
+Dump all EC registers as hexadecimal table.
 
 **read** &lt;register&gt;  
-Print the value of the given EC register number
+Read the value of a EC register.  
+Register range: 0-255
 
 **write** &lt;register&gt; &lt;value&gt; [-v|--verbose]  
-Write the given value to the given EC register number  
-If the verbose option is set, also read and print the updated value
+Write a value to a EC register.
+If the verbose option is set, also read and print the updated value.  
+Register range: 0-255  
+Value range: 0-255
  
 ###Examples
 Dump all EC registers into a file: `ec-probe dump > dump.txt`
