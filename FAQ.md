@@ -1,9 +1,10 @@
-[[Does NBFC support my notebook?|faq#does-nbfc-support-my-notebook]]  
-[[None of the existing configs works. Can you create one for my notebook?|faq#none-of-the-existing-configs-works-can-you-create-one-for-my-notebook]]  
-[[Is there a way to reset my notebook if something went wrong?|faq#is-there-a-way-to-reset-my-notebook-if-something-went-wrong]]  
-[[Are there any known incompatibilities with NBFC?|faq#are-there-any-known-incompatibilities-with-nbfc]]  
-[[Why does NBFC stop working when I start a game?|faq#why-does-nbfc-stop-working-when-i-start-a-game]]  
-[[Can I get notified when a new version of NBFC is released?|faq#can-i-get-notified-when-a-new-version-of-nbfc-is-released]]  
+* [[Does NBFC support my notebook?|faq#does-nbfc-support-my-notebook]]  
+* [[None of the existing configs works. Can you create one for my notebook?|faq#none-of-the-existing-configs-works-can-you-create-one-for-my-notebook]]  
+* [[Is there a way to reset my notebook if something went wrong?|faq#is-there-a-way-to-reset-my-notebook-if-something-went-wrong]]  
+* [[Are there any known incompatibilities with NBFC?|faq#are-there-any-known-incompatibilities-with-nbfc]]  
+* [[Why does NBFC stop working when I start a game?|faq#why-does-nbfc-stop-working-when-i-start-a-game]]  
+* [[Can I get notified when a new version of NBFC is released?|faq#can-i-get-notified-when-a-new-version-of-nbfc-is-released]]
+   
 <br>
 ***
 
