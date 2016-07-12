@@ -16,7 +16,7 @@ Example:
 </RegisterWriteConfiguration>
 ```
 ***
-######WriteMode
+####WriteMode
 Defines how the value will be written.
 
 Options:
@@ -25,7 +25,7 @@ Options:
 - Or: performs a binary OR operation (register = register | value)
 
 ***
-######WriteOccasion
+####WriteOccasion
 Defines when the value should be written.
 
 Options:
@@ -33,24 +33,24 @@ Options:
 - OnWriteFanSpeed: writes the value everytime the fan speed is set
 
 ***
-######Register
+####Register
 The register which will be manipulated.<br>
 Must be an integer between 0 and 255.
 ***
-######Value
+####Value
 The value which will be written.<br>
 Must be an integer between 0 and 255.
 ***
-######ResetRequired
+####ResetRequired
 Defines if the register should be reset before the service is shut down.
 ***
-######ResetValue
+####ResetValue
 The value which will be written upon reset.
 ***
-######ResetWriteMode
+####ResetWriteMode
 See [[WriteMode|Register-write-configuration#writemode]].
 Will only be applied on reset.
 ***
-######Description
+####Description
 A short description of what effect the RegisterWriteConfiguration will have.
 ***

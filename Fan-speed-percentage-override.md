@@ -11,15 +11,15 @@ Example:
 </FanSpeedPercentageOverride>
 ```
 ***
-######FanSpeedPercentage
+####FanSpeedPercentage
 The fan speed in percent.<br>
 Must be a floating point number between 0 and 100.
 ***
-######FanSpeedValue
+####FanSpeedValue
 The fan speed value which will be written to [[WriteRegister|Basic-fan-configuration#writeregister]].
 Must be an integer between 0 and 255.
 ***
-######TargetOperation
+####TargetOperation
 Defines for which operations the speeds should be overridden.
 
 Options:
