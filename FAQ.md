@@ -23,7 +23,7 @@ Usually, if you disable the fan control service, it will reset the EC (which con
 If this does not work, you can reset the EC manually.
 
 If the notebook has a removable battery:  
-Turn off the notebook, unplug it and remove tha battery for about 20-30 seconds.
+Turn off the notebook, unplug it and remove the battery for about 20-30 seconds.
 
 In case the battery is not removable:  
 Turn off the notebook, unplug it and press and hold the power button for 10-15 seconds.
