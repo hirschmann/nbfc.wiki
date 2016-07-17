@@ -18,12 +18,12 @@ Make sure these packages are installed on your machine:
 - [.NET Framework 4.5](https://www.microsoft.com/en-US/download/details.aspx?id=42643) (or newer)
 - [WiX Toolset v3.9](http://wixtoolset.org/releases/) (or newer)
 
-To build the solution, run the `build.ps1` script (which is included in the cloned repo) via Windows Powershell.
+To build the solution, run the `build.ps1` script (which is included in the cloned repo) via Windows Powershell.  
 If the build was successful there should be a setup file (NbfcBootstrapper.exe) at `nbfc\Windows\Setup\NbfcBootstrapper\bin\Release\`.
 
 ## Build on Linux
 
-Make sure the Mono runtime + development tools are installed on your machine (Debian based distros: mono-complete, Arch based distros: mono).
+Make sure the Mono runtime + development tools are installed on your machine (Debian based distros: _mono-complete_, Arch based distros: _mono_).
 
-To build the solution, run the `build.sh` script (which is included in the cloned repo).
-The result can be found at `nbfc/Linux/bin/ReleaseLinux`
+To build the solution, run the `build.sh` script (which is included in the cloned repo).  
+The result can be found at `nbfc/Linux/bin/ReleaseLinux`.
