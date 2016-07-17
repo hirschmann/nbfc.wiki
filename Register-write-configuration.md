@@ -3,6 +3,7 @@ Allows to write to any EC register.
 [[images/editor-register-write-cfg.png]] [[images/editor-register-write-cfg-edit.png]]
 
 Example:
+
 ```xml
 <RegisterWriteConfiguration>
   <WriteMode>Set</WriteMode>
@@ -15,42 +16,61 @@ Example:
   <Description>Fake thermal zone temperature</Description>
 </RegisterWriteConfiguration>
 ```
+
 ***
-####WriteMode
+
+#### WriteMode
+
 Defines how the value will be written.
 
 Options:
+
 - Set: overwrites the register with the specified value (register = value)
 - And: performs a binary AND operation (register = register & value)
 - Or: performs a binary OR operation (register = register | value)
 
 ***
-####WriteOccasion
+
+#### WriteOccasion
+
 Defines when the value should be written.
 
 Options:
+
 - OnInitialization: writes the value once upon initialization (everytime the fan control service is enabled or a config is applied)
 - OnWriteFanSpeed: writes the value everytime the fan speed is set
 
 ***
-####Register
-The register which will be manipulated.<br>
+
+#### Register
+
+The register which will be manipulated.  
 Must be an integer between 0 and 255.
 ***
-####Value
-The value which will be written.<br>
+
+#### Value
+
+The value which will be written.  
 Must be an integer between 0 and 255.
 ***
-####ResetRequired
+
+#### ResetRequired
+
 Defines if the register should be reset before the service is shut down.
 ***
-####ResetValue
+
+#### ResetValue
+
 The value which will be written upon reset.
 ***
-####ResetWriteMode
+
+#### ResetWriteMode
+
 See [[WriteMode|Register-write-configuration#writemode]].
 Will only be applied on reset.
 ***
-####Description
+
+#### Description
+
 A short description of what effect the RegisterWriteConfiguration will have.
 ***

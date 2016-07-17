@@ -2,25 +2,28 @@ NBFC comes with a command line interface: _nbfc.exe_
 It lets you configure and control the NoteBook FanControl service.
 
 Upon start the service will always load the last working settings, consisting of:
+
 * fan control service status (enabled/disabled)
 * selected config
 * fan speeds
 
-###Synopsis
+### Synopsis
+
 nbfc.exe [--version] [--help] &lt;command&gt; [&lt;args&gt;]
 
-###Commands
-**start**                    
+### Commands
+
+**start**  
 Start the service.
 
 **stop**  
 Stop the service.
 
-**status** [options]         
+**status** [options]  
 Get the service status.
   
 _options:_
-    
+
     -a, --all                  Show service and fan status
     -s, --service              Show service status only
     -f, --fan [<index>]        Show fan status only (fan index is zero based)
@@ -41,7 +44,8 @@ _options:_
     -s, --speed <value>        Set fan speed (range: 0-100)
     -f, --fan <index>          Fan index (zero based)
 
-###Examples
+### Examples
+
 Show service and fan status: `nbfc.exe status`  
 The _all_ option may be omitted.
 ***

@@ -1,6 +1,7 @@
 [[images/editor-fan-cfg-basic.png]]
 
 Example:
+
 ```xml
 <ReadRegister>46</ReadRegister>
 <WriteRegister>47</WriteRegister>
@@ -10,35 +11,50 @@ Example:
 <FanSpeedResetValue>255</FanSpeedResetValue>
 <FanDisplayName>CPU fan</FanDisplayName>
 ```
+
 ***
-####ReadRegister
-The register from which NBFC reads the fan speed.<br>
+
+#### ReadRegister
+
+The register from which NBFC reads the fan speed.  
 Must be an integer between 0 and 255.
 
 Note: [[ReadRegister|Basic-fan-configuration#readregister]] and [[WriteRegister|Basic-fan-configuration#writeregister]] may be equal.
 ***
-####WriteRegister
-The register which NBFC uses to control the fan.<br>
+
+#### WriteRegister
+
+The register which NBFC uses to control the fan.  
 Must be an integer between 0 and 255.
 ***
-####MinSpeedValue
-The value which puts the fan to the lowest possible speed (usually this stops the fan).<br>
+
+#### MinSpeedValue
+
+The value which puts the fan to the lowest possible speed (usually this stops the fan).  
 Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is `true`).
 
 Note: [[MinSpeedValue|Basic-fan-configuration#minspeedvalue]] does not necessarily have to be smaller than [[MaxSpeedValue|Basic-fan-configuration#maxspeedvalue]].
 ***
-####MaxSpeedValue
-The value which puts the fan to the highest possible speed.<br>
+
+#### MaxSpeedValue
+
+The value which puts the fan to the highest possible speed.  
 Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is `true`).
 ***
-####ResetRequired
+
+#### ResetRequired
+
 Defines if the EC should be reset before the service is shut down.
 ***
-####FanSpeedResetValue
-Defines the value which will be written to [[WriteRegsiter|Basic-fan-configuration#writeregister]] to reset the EC.<br>
+
+#### FanSpeedResetValue
+
+Defines the value which will be written to [[WriteRegsiter|Basic-fan-configuration#writeregister]] to reset the EC.  
 Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is `true`).
 ***
-####FanDisplayName
-A name for the fan. Useful to differentiate between multiple fans.<br>
+
+#### FanDisplayName
+
+A name for the fan. Useful to differentiate between multiple fans.  
 If this element is empty, the fan gets a default name (e.g. Fan #1).
 ***
