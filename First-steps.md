@@ -12,9 +12,9 @@ The various settings are explained here: [[Structure of a NBFC config file]]
 
 1. After you have built NBFC, copy the files to `/opt/nbfc/`
 1. To install the NBFC service, copy `nbfc.service` into `/etc/systemd/system/`
-1. To enable and start the service, type `systemctl enable nbfc --now`
-1. (optional) Add `/opt/nbfc/` to PATH, so you can call _nbfc.exe_ from anywhere
+1. To enable and start the service, open a terminal and type `systemctl enable nbfc --now`
+1. _(optional)_ Add `/opt/nbfc/` to PATH, so you can call _nbfc.exe_ from anywhere
 1. Select a config: `nbfc.exe config --apply "name of a config file without extension"`
 
-The NBFC service will start automatically. You can use the [[NBFC CLI (_nbfc.exe_)|Command line interface]] to control it.  
-If you want to completely disable the service, read this: [systemd: Using units](https://wiki.archlinux.org/index.php/systemd#Using_units).
+The NBFC service will start automatically. You can use the [[NBFC CLI (nbfc.exe)|Command line interface]] to control it.  
+If you want to completely disable the service, this article will be a good read: [systemd: Using units](https://wiki.archlinux.org/index.php/systemd#Using_units).
