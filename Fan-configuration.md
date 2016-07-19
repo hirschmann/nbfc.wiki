@@ -1,6 +1,6 @@
 Defines how NBFC controls a fan.
 
-A NBFC config file consists of 3 parts:
+A fan configuration element consists of 3 parts:
 
 - [[Basic fan configuration]]
 - Two or more [[Temperature threshold]] elements
