@@ -26,7 +26,7 @@ _options:_
 
     -a, --all                  Show service and fan status
     -s, --service              Show service status only
-    -f, --fan [<index>]        Show fan status only (fan index is zero based)
+    -f, --fan [<indices>]      Show fan status only (fan index is zero based)
 
 **config** [options]  
 List or apply existing configs.
@@ -51,6 +51,8 @@ The _all_ option may be omitted.
 ***
 Show the status of the first fan: `nbfc.exe status -f`  
 If no fan index is provided, it defaults to 0.
+***
+Show the status of the second and third fan: `nbfc.exe status -f  1 2`
 ***
 Load and apply a config: `nbfc.exe config -a "HP ProBook 6465b"`  
 The config name is the filename without extension.
