@@ -1,3 +1,5 @@
+(available since version 1.3.4)
+
 NBFC comes with a command line interface: _nbfc.exe_  
 It lets you configure and control the NoteBook FanControl service.
 
