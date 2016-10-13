@@ -1,3 +1,5 @@
+(available since version 1.4.2)
+
 NBFC comes with a EC probing tool: _ec-probe.exe_  
 It allows you to read from and write to the [embedded controller](https://en.wikipedia.org/wiki/Embedded_controller)'s registers.  
 This tool might be useful if you try to create a new config for an yet unsupported notebook model.
