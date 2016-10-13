@@ -19,7 +19,8 @@ Example:
 
 ***
 
-#### WriteMode
+#### WriteMode [deprecated]
+> :warning: In future versions, this option will not be supported anymore. Instead, the specified register will always be overwritten.
 
 Defines how the value will be written.
 
@@ -64,9 +65,10 @@ Defines if the register should be reset before the service is shut down.
 The value which will be written upon reset.
 ***
 
-#### ResetWriteMode
+#### ResetWriteMode [deprecated]
+> :warning: In future versions, this option will not be supported anymore. Instead, the specified register will always be overwritten.
 
-See [[WriteMode|Register-write-configuration#writemode]].
+See [[WriteMode|Register-write-configuration#writemode-deprecated]].
 Will only be applied on reset.
 ***
 
