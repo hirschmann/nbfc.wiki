@@ -4,8 +4,8 @@ Example:
 
 ```xml
 <FanDisplayName>CPU fan</FanDisplayName>
-<ReadRegister>46</ReadRegister>
 <WriteRegister>47</WriteRegister>
+<ReadRegister>46</ReadRegister>
 <MinSpeedValue>88</MinSpeedValue>
 <MaxSpeedValue>48</MaxSpeedValue>
 <IndependentReadMinMaxValues>false</IndependentReadMinMaxValues>
