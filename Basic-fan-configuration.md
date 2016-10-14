@@ -40,7 +40,7 @@ Must be an integer between 0 and 255.
 #### MinSpeedValue
 
 The value which puts the fan to the lowest possible speed (usually this stops the fan).  
-Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is `true`).
+Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is _true_).
 
 :bulb:Note: [[MinSpeedValue|Basic-fan-configuration#minspeedvalue]] does not necessarily have to be smaller than [[MaxSpeedValue|Basic-fan-configuration#maxspeedvalue]].
 ***
@@ -48,7 +48,7 @@ Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-c
 #### MaxSpeedValue
 
 The value which puts the fan to the highest possible fan speed.  
-Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is `true`).
+Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is _true_).
 ***
 
 #### IndependentReadMinMaxValues
