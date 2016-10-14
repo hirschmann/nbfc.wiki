@@ -32,13 +32,15 @@ If this value is below 100, it will be ignored and instead be set to 100.
 
 #### ReadWriteWords
 
-If `true`, NBFC will combine two 8bit registers to one 16bit register when reading or writing to the EC.<br>
-Does not apply for [[Register write configuration]]!  
-For most notebooks this should be set to `false`.
+If _true_, NBFC will combine two 8bit registers to one 16bit register when reading from or writing to the EC registers.
+Valid values: _true_ or _false_ 
+ 
+:warning: Does not apply for [[Register write configuration]]!  
+:bulb: Note: For most notebooks this should be set to _false_.
 ***
 
 #### CriticalTemperature
 
-If the temperature exceeds this threshold, NBFC will ignore all [[Temperature threshold]] elements and set the fan to 100% until the temperature drops below (CriticalTemperature - 15).<br>
+If the temperature exceeds this threshold, NBFC will ignore all [[Temperature threshold]] elements and set the fan to 100% until the temperature drops below (CriticalTemperature - 15).  
 Must be an integer (unit: degree Celsius).
 ***
