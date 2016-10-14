@@ -14,6 +14,12 @@ Example:
 
 ***
 
+#### FanSpeed
+
+The fan speed in percent.  
+Must be a floating point number between 0 and 100.
+***
+
 #### UpThreshold
 
 NBFC will select a TemperatureThreshold as soon as the temperature exceeds its UpThreshold.  
@@ -24,10 +30,4 @@ Must be an integer (unit: degree Celsius).
 
 NBFC will select the next lower threshold as soon as the temperature falls below the DownThreshold.  
 Must be an integer (unit: degree Celsius).
-***
-
-#### FanSpeed
-
-The fan speed in percent.  
-Must be a floating point number between 0 and 100.
 ***
