@@ -32,7 +32,7 @@ If this value is below 100, it will be ignored and instead be set to 100.
 
 #### ReadWriteWords
 
-If _true_, NBFC will combine two 8bit registers to one 16bit register when reading from or writing to the EC registers.
+If _true_, NBFC will combine two 8bit registers to one 16bit register when reading from or writing to the EC registers.  
 Valid values: _true_ or _false_ 
  
 :warning: Does not apply for [[Register write configuration]]!  
