@@ -5,7 +5,7 @@ Example:
 ```xml
 <NotebookModel>HP ProBook 6465b</NotebookModel>
 <Author>Stefan Hirschmann</Author>
-<EcPollInterval>6000</EcPollInterval>
+<EcPollInterval>3000</EcPollInterval>
 <ReadWriteWords>false</ReadWriteWords>
 <CriticalTemperature>75</CriticalTemperature>
 ```
