@@ -3,6 +3,7 @@
 Example:
 
 ```xml
+<FanDisplayName>CPU fan</FanDisplayName>
 <ReadRegister>46</ReadRegister>
 <WriteRegister>47</WriteRegister>
 <MinSpeedValue>88</MinSpeedValue>
@@ -12,7 +13,6 @@ Example:
 <MaxSpeedValueRead>0</MaxSpeedValueRead>
 <ResetRequired>true</ResetRequired>
 <FanSpeedResetValue>255</FanSpeedResetValue>
-<FanDisplayName>CPU fan</FanDisplayName>
 ```
 
 ***
