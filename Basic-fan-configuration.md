@@ -17,18 +17,24 @@ Example:
 
 ***
 
-#### ReadRegister
+#### FanDisplayName
 
-The register from which NBFC reads the fan speed.  
-Must be an integer between 0 and 255.
-
-:bulb:Note: [[ReadRegister|Basic-fan-configuration#readregister]] and [[WriteRegister|Basic-fan-configuration#writeregister]] may be equal.
+A name for the fan. Useful to differentiate between multiple fans.  
+If this element is empty, a default name will be assigned (e.g. Fan #1).
 ***
 
 #### WriteRegister
 
 The register which NBFC uses to control the fan.  
 Must be an integer between 0 and 255.
+***
+
+#### ReadRegister
+
+The register from which NBFC reads the fan speed.  
+Must be an integer between 0 and 255.
+
+:bulb:Note: [[ReadRegister|Basic-fan-configuration#readregister]] and [[WriteRegister|Basic-fan-configuration#writeregister]] may be equal.
 ***
 
 #### MinSpeedValue
@@ -78,10 +84,4 @@ Valid values: _true_ or _false_
 
 Defines the value which will be written to [[WriteRegsiter|Basic-fan-configuration#writeregister]] to reset the EC.  
 Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is _true_).
-***
-
-#### FanDisplayName
-
-A name for the fan. Useful to differentiate between multiple fans.  
-If this element is empty, a default name will be assigned (e.g. Fan #1).
 ***
