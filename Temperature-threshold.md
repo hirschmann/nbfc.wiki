@@ -6,9 +6,9 @@ Example:
 
 ```xml
 <TemperatureThreshold>
-  <UpThreshold>69</UpThreshold>
-  <DownThreshold>65</DownThreshold>
   <FanSpeed>65</FanSpeed>
+  <UpThreshold>69</UpThreshold>
+  <DownThreshold>65</DownThreshold>  
 </TemperatureThreshold>
 ```
 
