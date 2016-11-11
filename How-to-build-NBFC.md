@@ -15,7 +15,7 @@ If you aren't familiar with git you can download the latest revision of the sour
 
 Make sure these packages are installed on your machine:
 
-- [.NET Framework 4.5](https://www.microsoft.com/en-US/download/details.aspx?id=42643) (or newer)
+- [.NET Framework 4.6](https://www.microsoft.com/en-us/download/details.aspx?id=48130) (or newer)
 - [WiX Toolset v3.10.3](https://wix.codeplex.com/releases/view/624906)
 
 To build the solution, run the `build.ps1` script (which is included in the cloned repo) via Windows Powershell.  
