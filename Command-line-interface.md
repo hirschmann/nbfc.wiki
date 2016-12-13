@@ -43,6 +43,7 @@ _options:_
     -l, --list                 List all available configs (default)
     -s, --set <cfg-name>       Set a config (since 1.4.4)
     -a, --apply <cfg-name>     Set a config and enable fan control
+    -r, --recommend            Recommend configs which may work for your device (since 1.4.5)
 
 **set** [options]  
 Set the fan speed.
