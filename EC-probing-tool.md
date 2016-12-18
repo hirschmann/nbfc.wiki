@@ -14,18 +14,31 @@ usage: ec-probe.exe [--version] [--help] &lt;command&gt; [&lt;args&gt;]
 ### Commands
 
 **dump**  
-Dump all EC registers as hexadecimal table.
+Dump all EC registers.
 
 **read** &lt;register&gt;  
-Read the value of a EC register.  
+Read a byte from a EC register.  
 Register range: 0-255
 
-**write** &lt;register&gt; &lt;value&gt; [-v|--verbose]  
-Write a value to a EC register.
-If the _verbose_ option is set, also read and print the updated value.  
+**write** &lt;register&gt; &lt;value&gt; [options]  
+Write a byte to a EC register.
 Register range: 0-255  
 Value range: 0-255
- 
+
+_options:_
+
+    -v, --verbose                Be verbose
+
+**monitor** [options]  
+Monitor all EC registers for changes (since 1.5.0).
+
+_options:_
+
+    -t, --timespan <seconds>     Monitored timespan (default: infinite)
+    -i, --interval <seconds>     Set poll interval (default: 5)
+    -r, --report <path>          Create a report file at the specified path
+    -c, --clearly                Blanks out consecutive duplicate readings
+
 ### Examples
 
 Dump all EC registers into a file: `ec-probe.exe dump > dump.txt`
@@ -35,4 +48,7 @@ Write 0xFF to register 123: `ec-probe.exe write 123 0xFF`
 ***
 Read from register 123: `ec-probe.exe read 123`  
 Alternatively: `ec-probe.exe read 0x7B`
+***
+Monitor the EC registers and save a report: `ec-probe.exe monitor -r report.txt`  
+If no timespan is provided, _ec-probe_ will run until you cancel it by pressing `Ctrl + C`.
 ***
