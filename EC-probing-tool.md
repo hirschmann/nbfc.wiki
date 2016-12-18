@@ -21,7 +21,7 @@ Read a byte from a EC register.
 Register range: 0-255
 
 **write** &lt;register&gt; &lt;value&gt; [options]  
-Write a byte to a EC register.
+Write a byte to a EC register.  
 Register range: 0-255  
 Value range: 0-255
 
