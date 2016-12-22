@@ -62,14 +62,16 @@ Valid values: _true_ or _false_
 #### MinSpeedValueRead
 
 The value which corresponds to the lowest possible fan speed.  
-Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is _true_).
+Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is _true_).  
+Will be ignored if [[IndependentReadMinMaxValues|Basic-fan-configuration#independentreadminmaxvalues]] is _false_).
 
 (available since version 1.4.2)
 ***
 
 ####MaxSpeedValueRead
 The value which corresponds to the highest possible fan speed.  
-Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is _true_).
+Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is _true_).  
+Will be ignored if [[IndependentReadMinMaxValues|Basic-fan-configuration#independentreadminmaxvalues]] is _false_).
 
 (available since version 1.4.2)
 ***
