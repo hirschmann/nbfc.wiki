@@ -4,6 +4,7 @@
 - [[FAQ]]
 - [[First steps]]
 - [[How to build NBFC]]
+- [[Files and directories overview]]
 
 #### Configuration
 
