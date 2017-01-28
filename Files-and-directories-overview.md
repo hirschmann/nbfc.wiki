@@ -1,9 +1,11 @@
 ## Windows
-Install directory: `C:\Program Files (x86)\NoteBook FanControl\`  
-Configs directory: `C:\Program Files (x86)\NoteBook FanControl\Configs\`  
-Service settings: `C:\ProgramData\NbfcService\`  
-GUI client settings: `%userprofile%\AppData\Roaming\StagWare\`
-
+|                     | Path                                                |
+| ------------------- | --------------------------------------------------- |
+| Install directory   | C:\Program Files (x86)\NoteBook FanControl\         |
+| Configs directory   | C:\Program Files (x86)\NoteBook FanControl\Configs\ |
+| Service settings    | C:\ProgramData\NbfcService\                         |  
+| GUI client settings | _%userprofile%_\AppData\Roaming\StagWare\           |
+<br>
 Get the NBFC service log of the last 7 days:
 
 ```powershell
@@ -11,12 +13,14 @@ Get-EventLog -LogName "Application" -Source "NoteBookFanControlService" -After $
 ```
 
 ## Linux
-Install directory: `/opt/nbfc/`  
-Configs directory: `/opt/nbfc/Configs/`  
-Service settings: `/etc/NbfcService/`  
-Service unit: `/etc/systemd/system/nbfc.service`  
-Service sleep hook unit: `/etc/systemd/system/nbfc-sleep.service`  
-
+|                         | Path                                   |
+| ----------------------- | -------------------------------------- |
+| Install directory       | /opt/nbfc/                             |
+| Configs directory       | /opt/nbfc/Configs/                     |
+| Service settings        | /etc/NbfcService/                      |
+| Service unit            | /etc/systemd/system/nbfc.service       |
+| Service sleep hook unit | /etc/systemd/system/nbfc-sleep.service |
+<br>
 Get the NBFC service log of the last 7 days:
 
 ```bash
