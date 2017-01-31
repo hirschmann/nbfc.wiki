@@ -30,8 +30,8 @@ Must be an integer (unit: degree Celsius).
 
 NBFC will select the next lower threshold as soon as the temperature falls below the DownThreshold.  
 Must be an integer (unit: degree Celsius).
-***
-
+<br>
+<br>
 ## Example
 
 Let's say you want to achieve the following behavior:
@@ -41,7 +41,8 @@ Let's say you want to achieve the following behavior:
 - at 65°C the fan speeds up to 50%
 - at 70°C the fan spins with full speed
 
-You would create the following thresholds:  
+You would create the following thresholds:
+  
 [[images/editor-fan-cfg-thresholds-example.png]]
 
 This is how you would define the thresholds in XML:
@@ -87,4 +88,4 @@ Now that you know how DownThresholds work, it should be easy to understand why t
 
 ### A final recommendation
 
-If you want to create custom TemperatureThresholds, it's easier to modifiy the default thresholds, than to start from scratch.
+If you want to create custom TemperatureThresholds, it's easier to modify the default thresholds, than to start from scratch.
