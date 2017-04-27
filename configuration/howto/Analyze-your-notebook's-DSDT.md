@@ -19,6 +19,7 @@ Device (LPCB)
     Device (EC0)
     {
         // EC register map
+        // OperationRegion (region_name, address_space_type, start_offset, region_size)
         OperationRegion (ECRM, EmbeddedControl, 0x00, 0xFF)
         Field (ECRM, ByteAcc, NoLock, Preserve)
         {
