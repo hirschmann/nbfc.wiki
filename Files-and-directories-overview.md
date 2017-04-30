@@ -9,7 +9,7 @@
 Get the NBFC service log of the last 7 days:
 
 ```powershell
-Get-EventLog -LogName "Application" -Source "NoteBookFanControlService" -After $(Get-Date).AddDays(-7)`
+Get-EventLog -LogName "Application" -Source "NoteBookFanControlService" -After $(Get-Date).AddDays(-7)
 ```
 
 ## Linux
