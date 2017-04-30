@@ -15,8 +15,8 @@ If you aren't familiar with git you can download the latest revision of the sour
 
 Make sure these packages are installed on your machine:
 
-- [Visual Studio 2015 (Community)](https://www.visualstudio.com/downloads/)
-- [WiX Toolset v3.10.3](https://wix.codeplex.com/releases/view/624906)
+- [Visual Studio 2017 (Community)](https://www.visualstudio.com/downloads/)
+- [WiX Toolset v3.11](http://wixtoolset.org/releases/)
 
 To build the solution, run the `build.ps1` script (which is included in the cloned repo) via Windows Powershell.  
 If the build was successful there should be a setup file (NbfcBootstrapper.exe) at `nbfc\Windows\Setup\NbfcBootstrapper\bin\Release\`.
