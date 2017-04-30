@@ -1,6 +1,5 @@
-#### Introduction
+#### [[Home]]
 
-- [[Home]]
 - [[FAQ]]
 - [[First steps]]
 - [[How to build NBFC]]
