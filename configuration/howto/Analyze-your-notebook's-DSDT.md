@@ -1,5 +1,5 @@
 The Differentiated System Description Table (DSDT) is part of the [Advanced Configuration and Power Interface (ACPI)](https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface) which allows an operating system to communicate with the system firmware (BIOS/UEFI).
-It contains very useful information about your notebook's hardware, including the EC.
+It contains useful information about your notebook's hardware, including the EC.
 
 In this chapter I will show you how to disassemble and analyze the DSDT.
 First, please download this [[DSDT editor|bin/DSDTEditor.zip]] (requires Java). Unzip it, start it and then disassemble the DSDT (File --> extract DSDT, may take up to a minute).
@@ -33,16 +33,18 @@ Device (LPCB)
             TENA,   8,
             // ...
             Offset (0x2E),
-            FRDC,   8,      // fan read cycle(?)
-            FTGC,   8,      // fan target cycle(?)
+            FRDC,   8,      // fan read duty cycle
+            FTGC,   8,      // fan target (duty) cycle
             PLTP,   8,
+            Offset (0x32),
+            DTMP,   8,
             // ...
         }
     }
 }
 ```
 
-Basically you have to look for fields in the _EmbeddedControl_ address space which describe the EC's registers. Then you can try to discover the register(s) which let you control the fan(s). Unfortunately the register names often aren't exactly meaningful, so you have to find out their purpose either by looking at how they are used within methods in the DSDT code or simply by looking at the register's values (see [[Monitor-the-EC's-registers]]).
+Basically you have to look for fields in the _EmbeddedControl_ address space which describe the EC's registers. Then you can try to discover the register(s) which let you control the fan(s). Unfortunately names of ACPI-objects are limited to 4 characters which doesn't make them exactly meaningful. Because of this limitation, you have to find out their purpose either by looking at how they are used within methods in the DSDT code or simply by looking at the register's values (see [[Monitor-the-EC's-registers]]).
 
 The former could look something like this:
 
@@ -85,11 +87,11 @@ Method (GFRM, 0, Serialized)
 ```
 
 This method shows us that _FRDC_ holds the fan speed value (and how to convert this value into RPM which is currently not supported by NBFC).  
-I repeated this procedure for more registers and this is what I found out:
+I repeated this procedure for some more registers which looked interesting and this is what I found out:
 
 - [[ReadRegister|Basic-fan-configuration#readregister]]: FRDC is at 0x2E = 46 (decimal)
-- [[ReadRegister|Basic-fan-configuration#writeregister]]: FTGC is at 0x2E + 1 byte = 47 (decimal)
-- [[ReadWriteWords|Basic-configuration#readwritewords]]: must be set to _false_, because register width is 8 bit (1 byte)
+- [[WriteRegister|Basic-fan-configuration#writeregister]]: FTGC is at 0x2E + 1 byte = 47 (decimal)
+- [[ReadWriteWords|Basic-configuration#readwritewords]]: must be set to _false_, because the EC uses only one 8 bit (= 1 byte) wide register to store the fan speed instead of 2 8 bit wide (= 2 byte = 1 word) registers
 - _CRZN_ is at 0x22 = 34 (decimal) and allows us to select the current thermal zone
 - _TEMP_ is at 0x22 + 4 byte = 38 (decimal) and allows us to get (or set) the temperature of the currently selected thermal zone
 
