@@ -1,7 +1,6 @@
 This part of the tutorial  covers some tools and techniques which come in handy if you want to verify your findings from previous chapters, or haven't figured out yet which EC registers allow you to control your notebook's the fan(s).
 
-:warning: Before you go on:  
-Backup your system to be able to restore it in case something goes wrong and make sure you know how to [[reset the EC to default|FAQ#is-there-a-way-to-reset-my-notebook-if-something-went-wrong]].  
+> :warning: Before you go on, backup your system to be able to restore it in case something goes wrong and make sure you know how to [[reset the EC to default|FAQ#is-there-a-way-to-reset-my-notebook-if-something-went-wrong]].  
 Also disable all hardware monitoring tools (and the like) which could interfere when accessing the EC.
 
 # EC probing tool
