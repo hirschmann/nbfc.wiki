@@ -38,8 +38,8 @@ If that doesn't work, search in your notebook's user manual for a way to reset i
 
 #### Are there any known incompatibilities with NBFC?
 
-Some hardware monitoring tools could interfere with NBFC.  
-There has also been reported some weird behavior in conjunction with ImDisk Toolkit.
+In general, some hardware monitoring tools could interfere with NBFC.  
+These tools have reportedly (on some systems) caused weird behavior in conjunction with NBFC, or prevented NBFC from starting: ImDisk Toolkit, HWiNFO, MSI Afterburner with an older version of Rivatuner statistics server
 ***
 
 #### Why does NBFC stop working when I start a game?
