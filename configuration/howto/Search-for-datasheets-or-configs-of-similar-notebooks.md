@@ -6,7 +6,7 @@ In case none of the already existing configs works, you can also open your noteb
 
 The EC (or Super I/O chip) should look something like this:
 
-[[images/superio.jpg]]
+[[/images/superio.jpg]]
 
 Well-known vendors of ECs and Super I/O chips are:
 
