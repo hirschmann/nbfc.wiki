@@ -1,12 +1,12 @@
-This part of the tutorial  covers some tools and techniques which come in handy if you want to verify your findings from previous chapters, or haven't figured out yet which EC registers allow you to control your notebook's the fan(s).
+This part of the tutorial covers some tools and techniques which come in handy if you want to verify your findings from previous chapters, or haven't figured out yet which EC registers allow you to control your notebook's the fan(s).
 
 > :warning: Before you go on, backup your system to be able to restore it in case something goes wrong and make sure you know how to [[reset the EC to default|FAQ#is-there-a-way-to-reset-my-notebook-if-something-went-wrong]].  
-Also disable all hardware monitoring tools (and the like) which could interfere when accessing the EC.
+Also, disable all hardware monitoring tools (and the like) which could interfere when accessing the EC.
 
 # EC probing tool
 
 NBFC comes with a tool which provides an easy way to monitor and access the EC's registers: [[ec-probe|EC-probing-tool]]  
-Hereafter I will explain all of *ec-probe's* features and how to use them.
+Hereafter I will explain all *ec-probe* features and how to use them.
 
 ## Search for registers which correlate with the fan's speed
 
@@ -34,7 +34,7 @@ The registers were monitored for a little more than 4 minutes. After about half 
 
 At the first glance the result might look quite confusing, but if you could have heard the fan noise during this monitoring run, you would've been able to recognize that every time register *0x2F* changed, the fan noise also significantly changed.
 Additionally, as you can see, register *0x2E* follows register *0x2F* with a little delay.
-So it looks like register *0x2F* corresponds to the target fan speed and register *0x2E* corresponds to the actual fan speed. This confirms the findings from chapter 2.  
+So, it looks like register *0x2F* corresponds to the target fan speed and register *0x2E* corresponds to the actual fan speed. This confirms the findings from chapter 2.  
 Another thing you can see (especially if you plot the register's values) is, that registers *0x26* and *0x32* are temperature readings, which again confirms the findings from chapter 2.
 
 After you've found some interesting registers and made some assumptions based on your observations, the next step is to verify them.
@@ -64,21 +64,21 @@ F0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 
 Next, write a value to the register which you've identified before as write register and see if the fan shows a reaction.
 
-In case the fan reacts to your input: Congratulations - your are now able to control your notebook's fan(s).
+In case the fan reacts to your input: Congratulations - you are now able to control your notebook's fan(s).
 You can now go on and find out which value lets the fan spin at maximum or minimum speed by writing different values to the newly found write register and observing the fan's reaction.
-You should also check if the write register needs to be reset to a certain value in order to hand the control over the fan back to the EC-firmware.
+You should also check if the write register needs to be reset to a certain value to hand the control over the fan back to the EC-firmware.
 
-If the fan changes the speed only for a short period of time, or doesn't react at all, you're either writing to the wrong register, or you have to enable the EC's _manual control mode_ which disables the EC's builtin fan control logic and let's you control the fan(s) manually.
-Unfortunately it's pretty unlikely to find out how to do this by poking around in the EC's registers. I recommend to give the different approaches, which were explained in the previous chapters, another try.
+If the fan changes the speed only for a short period, or doesn't react at all, you're either writing to the wrong register, or you must enable the EC's _manual control mode_ which disables the EC's builtin fan control logic and lets you control the fan(s) manually.
+Unfortunately, it's unlikely to find out how to do this by poking around in the EC's registers. I recommend to give the different approaches, which were explained in the previous chapters, another try.
 
 Finally, if you were successful, you can combine all the knowledge you've gathered and [[create a config file]].
 
 # Appendix: Read & Write Everything
 
-If you prefer GUI over the command line, check out the really awesome [RWEverything](http://rweverything.com/).
+If you prefer GUI over the command line, check out the awesome [RWEverything](http://rweverything.com/).
 
 You can use *RWEverything* instead of *ec-probe* to verify your findings:
 
 [[/images/rw-everything.png]]
 
-Although *RWEverything* is an extremely powerful tool,  if you're searching for registers which allow you to control the fan, I still recommend using *ec-probe's* monitoring feature, because *RWEverything* lacks similar functionality.
+Although *RWEverything* is an extremely powerful tool, if you're searching for registers which allow you to control the fan, I still recommend using *ec-probe's* monitoring feature, because *RWEverything* lacks similar functionality.
