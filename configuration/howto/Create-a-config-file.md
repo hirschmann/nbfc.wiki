@@ -72,6 +72,6 @@ The extended config looks like that:
 </FanControlConfigV2>
 ```
 
-As icing on the cake you can add your own [[Temperature-threshold]]s to make the fan behave exactly like you want.
+As icing on the cake you can add your own [[Temperature threshold]]s to make the fan behave exactly like you want.
 
 Congratulations! You have successfully created a NBFC config file. Please don't forget to share it with others :)
