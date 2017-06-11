@@ -65,7 +65,7 @@ F0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 Next, write a value to the register which you've identified before as write register and see if the fan shows a reaction.
 
 In case the fan reacts to your input: Congratulations - your are now able to control your notebook's fan(s).
-You can now go on and find out which value let's the fan spin at maximum or minimum speed by writing different values to the newly found write register and observing the fan's reaction.
+You can now go on and find out which value lets the fan spin at maximum or minimum speed by writing different values to the newly found write register and observing the fan's reaction.
 You should also check if the write register needs to be reset to a certain value in order to hand the control over the fan back to the EC-firmware.
 
 If the fan changes the speed only for a short period of time, or doesn't react at all, you're either writing to the wrong register, or you have to enable the EC's _manual control mode_ which disables the EC's builtin fan control logic and let's you control the fan(s) manually.
