@@ -19,5 +19,5 @@ As soon as you have found the chip, write down the model number and look it up o
 The datasheet should provide you with all information you need to create a NBFC config.
 
 Unfortunately datasheets are not always publicly available.  
-If your search was unlucky, go on with the next chapter: [[Analyze-your-notebook's-DSDT]]  
-Otherwise go on with chapter 3: [[Probe-the-EC's-registers]]
+If your search was unlucky, go on with the next chapter: [[Analyze your notebook's DSDT]]  
+Otherwise go on with chapter 3: [[Probe the EC's registers]]
