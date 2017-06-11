@@ -87,7 +87,7 @@ Method (GFRM, 0, Serialized)
 ```
 
 This method shows us that _FRDC_ holds the fan speed value (and how to convert this value into RPM which is currently not supported by NBFC).  
-I repeated this procedure for some more registers which looked interesting and this is what I found out:
+I repeated this procedure for some more registers which looked interesting and this is what I found out so far:
 
 - [[ReadRegister|Basic-fan-configuration#readregister]]: FRDC is at 0x2E = 46 (decimal)
 - [[WriteRegister|Basic-fan-configuration#writeregister]]: FTGC is at 0x2E + 1 byte = 47 (decimal)
@@ -95,46 +95,7 @@ I repeated this procedure for some more registers which looked interesting and t
 - _CRZN_ is at 0x22 = 34 (decimal) and allows us to select the current thermal zone
 - _TEMP_ is at 0x22 + 4 byte = 38 (decimal) and allows us to get (or set) the temperature of the currently selected thermal zone
 
-This is what it looks like if we try to translate this information into a NBFC config:
-
-```xml
-<?xml version="1.0"?>
-<FanControlConfigV2 xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <NotebookModel>HP ProBook 6465b</NotebookModel>
-  <ReadWriteWords>false</ReadWriteWords>
-  <FanConfigurations>
-    <FanConfiguration>
-      <ReadRegister>46</ReadRegister>
-      <WriteRegister>47</WriteRegister>
-    </FanConfiguration>
-  </FanConfigurations>
-  <RegisterWriteConfigurations>
-    <RegisterWriteConfiguration>
-      <WriteMode>Set</WriteMode>
-      <WriteOccasion>OnInitialization</WriteOccasion>
-      <Register>34</Register>
-      <Value>1</Value>
-      <ResetRequired>true</ResetRequired>
-      <ResetValue>1</ResetValue>
-      <Description>Select thermal zone</Description>
-    </RegisterWriteConfiguration>
-    <RegisterWriteConfiguration>
-      <WriteMode>Set</WriteMode>
-      <WriteOccasion>OnInitialization</WriteOccasion>
-      <Register>38</Register>
-      <Value>28</Value>
-      <ResetRequired>true</ResetRequired>
-      <ResetValue>0</ResetValue>
-      <Description>Fake thermal zone temperature</Description>
-    </RegisterWriteConfiguration>
-  </RegisterWriteConfigurations>
-</FanControlConfigV2>
-```
-
-This config sets the temperature of thermal zone 1 (in this case: CPUZ, the CPU zone) to 28°C on initialization. The reason for this will be explained in the final chapter. Register 47 is used to control the fan.  
-
 Though your notebook's DSDT may differ completely from my example, I hope this gives you an idea of what you have to search for.
 I will not go further into detail because you don't have to fully understand the DSDT to extract some useful information. If you want to learn more, you should read the ACPI specifications.
 
-If you think this chapter is too complicated or your notebook's DSDT does not offer you any useful information at all, go on with the next chatper: [[Monitor-the-EC's-registers]]  
-Otherwise go on with the final chapter: [[Create-a-NBFC-config]]
+Regardless of wether you were successful or your notebook's DSDT does not offer you any useful information at all, you can still go on with the next chapter: [[Probe-the-EC's-registers]]

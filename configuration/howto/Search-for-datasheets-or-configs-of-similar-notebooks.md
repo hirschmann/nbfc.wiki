@@ -20,4 +20,4 @@ The datasheet should provide you with all information you need to create a NBFC 
 
 Unfortunately datasheets are not always publicly available.  
 If your search was unlucky, go on with the next chapter: [[Analyze-your-notebook's-DSDT]]  
-Otherwise go on with the final chapter: [[Create-a-NBFC-config]]
+Otherwise go on with chapter 3: [[Probe-the-EC's-registers]]

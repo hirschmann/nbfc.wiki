@@ -14,4 +14,4 @@ In the following chapters I will describe different ways of how to gather inform
 1. [[Search for datasheets or configs of similar notebooks]]
 2. [[Analyze your notebook's DSDT]]
 3. [[Probe the EC's registers]]
-4. [[Create-a-NBFC-config]]
+4. [[Create-a-config-file]]
