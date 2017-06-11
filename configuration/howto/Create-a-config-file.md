@@ -31,10 +31,10 @@ Then you can go on and translate this knowledge into a NBFC config file:
 </FanControlConfigV2>
 ```
 
-This is a working config, but sometimes you have to jump through some extra hoops (like enabling the EC's _manual control mode_) to make it perfect.
-This can be achieved via _RegisterWriteConfigurations_.
+This is a working config, but sometimes you must jump through some extra hoops (like enabling the EC's _manual control mode_) to make it perfect.
+This can be achieved via [[RegisterWriteConfigurations|Register-write-configuration]].
 
-In this example, the temperature of thermal zone 1 (in this case: CPUZ, the CPU zone) needs to be set to 28°C. This is a little hack which is required because the ProBook 6465b's EC doesn't allow the fan to be turned off as long as the CPU temperature is over a certain threshold.
+In this example, the temperature of thermal zone 1 (in this case: CPUZ, the CPU zone) needs to be set to 28°C. This is a little hack which is required because the ProBook 6465b's EC doesn't allow the fan to be turned off if the CPU temperature is over a certain threshold.
 
 The extended config looks like that:
 
@@ -72,6 +72,6 @@ The extended config looks like that:
 </FanControlConfigV2>
 ```
 
-As icing on the cake you can add your own [[Temperature threshold]]s to make the fan behave exactly like you want.
+As icing on the cake you can add your own [[temperature threshold]]s to make the fan behave exactly like you want.
 
 Congratulations! You have successfully created a NBFC config file. Please don't forget to share it with others :)
