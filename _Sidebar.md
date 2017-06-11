@@ -12,7 +12,7 @@
   - [[Analyze your notebook's DSDT]]
   - [[Probe the EC's registers]]
   - [[Create a config file]]
-
+---
 - [[Structure of a NBFC config file]]
   - [[Basic configuration]]
   - [[Fan configuration]]
