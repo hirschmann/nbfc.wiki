@@ -43,7 +43,7 @@ Let's say you want to achieve the following behavior:
 
 You would create the following thresholds:
   
-[[images/editor-fan-cfg-thresholds-example.png]]
+[[/images/editor-fan-cfg-thresholds-example.png]]
 
 This is how you would define the thresholds in XML:
 
