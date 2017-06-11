@@ -72,14 +72,14 @@ You should also check if the write register needs to be reset to a certain value
 If the fan changes the speed only for a short period of time, or doesn't react at all, you're either writing to the wrong register, or you have to enable the EC's _manual control mode_ which disables the EC's builtin fan control logic and let's you control the fan(s) manually.
 Unfortunately it's pretty unlikely to find out how to do this by poking around in the EC's registers. I recommend to give the different approaches, which were explained in the previous chapters, another try.
 
-Finally, if you were successful, you can combine all the knowledge you've gathered and [[Create-a-config-file]].
+Finally, if you were successful, you can combine all the knowledge you've gathered and [[create a config file]].
 
 # Appendix: Read & Write Everything
 
 If you prefer GUI over the command line, check out the really awesome [RWEverything](http://rweverything.com/).
 
-You can use `RWEverything` instead of `ec-probe` to verify your findings:
+You can use *RWEverything* instead of *ec-probe* to verify your findings:
 
 [[/images/rw-everything.png]]
 
-Although `RWEverything` is an extremely powerful tool,  if you're searching for registers which allow you to control the fan, I still recommend using `ec-probe's` monitoring feature, because `RWEverything` lacks similar functionality.
+Although *RWEverything* is an extremely powerful tool,  if you're searching for registers which allow you to control the fan, I still recommend using *ec-probe's* monitoring feature, because *RWEverything* lacks similar functionality.
