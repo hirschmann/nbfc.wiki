@@ -44,7 +44,7 @@ Device (LPCB)
 }
 ```
 
-Basically you have to look for fields in the _EmbeddedControl_ address space which describe the EC's registers. Then you can try to discover the register(s) which let you control the fan(s). Unfortunately names of ACPI-objects are limited to 4 characters which doesn't make them exactly meaningful. Because of this limitation, you have to find out their purpose either by looking at how they are used within methods in the DSDT code or simply by looking at the register's values (see [[Probe-the-EC's-registers]]).
+Basically you have to look for fields in the _EmbeddedControl_ address space which describe the EC's registers. Then you can try to discover the register(s) which let you control the fan(s). Unfortunately names of ACPI-objects are limited to 4 characters which doesn't make them exactly meaningful. Because of this limitation, you have to find out their purpose either by looking at how they are used within methods in the DSDT code or simply by looking at the register's values (see [[Probe the EC's registers]]).
 
 The former could look something like this:
 
@@ -98,4 +98,4 @@ I repeated this procedure for some more registers which looked interesting and t
 Though your notebook's DSDT may differ completely from my example, I hope this gives you an idea of what you have to search for.
 I will not go further into detail because you don't have to fully understand the DSDT to extract some useful information. If you want to learn more, you should read the ACPI specifications.
 
-Regardless of wether you were successful or your notebook's DSDT does not offer you any useful information at all, you can still go on with the next chapter: [[Probe-the-EC's-registers]]
+Regardless of wether you were successful or your notebook's DSDT does not offer you any useful information at all, you can still go on with the next chapter: [[Probe the EC's registers]]
