@@ -1,6 +1,6 @@
 Overrides the default algorithm to calculate fan speeds.
 
-[[images/editor-fan-cfg-overrides.png]] [[images/editor-fan-cfg-overrides-edit.png]]
+[[/images/editor-fan-cfg-overrides.png]] [[/images/editor-fan-cfg-overrides-edit.png]]
 
 Example:
 

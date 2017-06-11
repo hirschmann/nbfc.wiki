@@ -6,7 +6,7 @@ Also disable all hardware monitoring tools (and the like) which could interfere 
 
 # EC probing tool
 
-NBFC comes with a tool which provides an easy way to monitor and access the EC's registers: [[**ec-probe**|EC-probing-tool]]  
+NBFC comes with a tool which provides an easy way to monitor and access the EC's registers: [[ec-probe|EC-probing-tool]]  
 Hereafter I will explain all of *ec-probe's* features and how to use them.
 
 ## Search for registers which correlate with the fan's speed
@@ -80,6 +80,6 @@ If you prefer GUI over the command line, check out the really awesome [RWEveryth
 
 You can use `RWEverything` instead of `ec-probe` to verify your findings:
 
-[[images/rw-everything.png]]
+[[/images/rw-everything.png]]
 
 Although `RWEverything` is an extremely powerful tool,  if you're searching for registers which allow you to control the fan, I still recommend using `ec-probe's` monitoring feature, because `RWEverything` lacks similar functionality.

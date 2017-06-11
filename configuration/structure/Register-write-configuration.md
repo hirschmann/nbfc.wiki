@@ -1,6 +1,6 @@
 Allows to write to any EC register.
 
-[[images/editor-register-write-cfg.png]] [[images/editor-register-write-cfg-edit.png]]
+[[/images/editor-register-write-cfg.png]] [[/images/editor-register-write-cfg-edit.png]]
 
 Example:
 

@@ -1,4 +1,4 @@
-[[images/editor-basic-cfg.png]]
+[[/images/editor-basic-cfg.png]]
 
 Example:
 
