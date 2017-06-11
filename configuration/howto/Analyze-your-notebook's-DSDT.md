@@ -44,7 +44,7 @@ Device (LPCB)
 }
 ```
 
-Basically you have to look for fields in the _EmbeddedControl_ address space which describe the EC's registers. Then you can try to discover the register(s) which let you control the fan(s). Unfortunately names of ACPI-objects are limited to 4 characters which doesn't make them exactly meaningful. Because of this limitation, you have to find out their purpose either by looking at how they are used within methods in the DSDT code or simply by looking at the register's values (see [[Monitor-the-EC's-registers]]).
+Basically you have to look for fields in the _EmbeddedControl_ address space which describe the EC's registers. Then you can try to discover the register(s) which let you control the fan(s). Unfortunately names of ACPI-objects are limited to 4 characters which doesn't make them exactly meaningful. Because of this limitation, you have to find out their purpose either by looking at how they are used within methods in the DSDT code or simply by looking at the register's values (see [[Probe-the-EC's-registers]]).
 
 The former could look something like this:
 
