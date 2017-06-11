@@ -6,7 +6,7 @@ First, please download this [[DSDT editor|/bin/DSDTEditor.zip]] (requires Java).
 You will see a bunch of ASL code (see [ACPI specifications](http://uefi.org/specifications), ch. 19 and [ACPICA documentation](https://acpica.org/documentation)).  
 It might look cryptic, but even if you've never heard of ASL before you can still try to get some information out of it.
 
-In order to show you what you have to search for, let's take a look at these excerpts from my notebook's DSDT.  
+To show you what you have to search for, let's take a look at these excerpts from my notebook's DSDT.  
 I omitted (for our purposes) irrelevant code and added some comments:
 
 [//comment]: # (use js syntax highlighting for asl, because it looks best on github)
@@ -44,12 +44,12 @@ Device (LPCB)
 }
 ```
 
-Basically you have to look for fields in the _EmbeddedControl_ address space which describe the EC's registers. Then you can try to discover the register(s) which let you control the fan(s). Unfortunately names of ACPI-objects are limited to 4 characters which doesn't make them exactly meaningful. Because of this limitation, you have to find out their purpose either by looking at how they are used within methods in the DSDT code or simply by looking at the register's values (see [[Probe the EC's registers]]).
+Basically, you should look for fields in the _EmbeddedControl_ address space which describe the EC's registers. Then you can try to discover the register(s) which let you control the fan(s). Unfortunately, names of ACPI-objects are limited to 4 characters which doesn't make them exactly meaningful. Because of this limitation, you have to find out their purpose either by looking at how they are used within methods in the DSDT code or simply by looking at the register's values (see [[Probe the EC's registers]]).
 
 The former could look something like this:
 
 ```js
-// Get fan rpm(?), 0 arguments, calls are serialized (similar to synchronized in Java)
+// Get fan rpm(?), 0 arguments, calls are serialized (like synchronized in Java)
 // synchronized int GFRM()
 Method (GFRM, 0, Serialized)
 {
@@ -95,7 +95,7 @@ I repeated this procedure for some more registers which looked interesting and t
 - _CRZN_ is at 0x22 = 34 (decimal) and allows us to select the current thermal zone
 - _TEMP_ is at 0x22 + 4 byte = 38 (decimal) and allows us to get (or set) the temperature of the currently selected thermal zone
 
-Though your notebook's DSDT may differ completely from my example, I hope this gives you an idea of what you have to search for.
+Though your notebook's DSDT may differ completely from my example, I hope this gives you an idea of what should to search for.
 I will not go further into detail because you don't have to fully understand the DSDT to extract some useful information. If you want to learn more, you should read the ACPI specifications.
 
-Regardless of wether you were successful or your notebook's DSDT does not offer you any useful information at all, you can still go on with the next chapter: [[Probe the EC's registers]]
+Regardless of whether you were successful or your notebook's DSDT does not offer you any useful information at all, you can still go on with the next chapter: [[Probe the EC's registers]]
