@@ -62,7 +62,7 @@ E0: A6 0B FF 08 00 F4 6E 01 01 00 1A 00 00 FF FF 00
 F0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 ```
 
-Next, write a value to the register which you've identified before as write register and see if the fan shows a reaction.
+Next, write a value to the register which you've identified before as write register and see if the fan shows a reaction, e.g. `ec-probe write 0x2F 50`
 
 In case the fan reacts to your input: Congratulations - you are now able to control your notebook's fan(s).
 You can now go on and find out which value lets the fan spin at maximum or minimum speed by writing different values to the newly found write register and observing the fan's reaction.
