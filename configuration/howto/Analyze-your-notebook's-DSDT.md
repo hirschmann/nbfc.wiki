@@ -23,22 +23,23 @@ Device (LPCB)
         OperationRegion (ECRM, EmbeddedControl, 0x00, 0xFF)
         Field (ECRM, ByteAcc, NoLock, Preserve)
         {
-            // ...
+        // ...
             Offset (0x22),
-            CRZN,   8,      // current (thermal) zone
+        //  name,   bits
+            CRZN,   8,      // 0x22: current (thermal) zone
             THTA,   8,
             HYST,   8,
             CRIT,   8,
-            TEMP,   8,      // temperature
+            TEMP,   8,      // 0x26: temperature
             TENA,   8,
-            // ...
+        // ...
             Offset (0x2E),
-            FRDC,   8,      // fan read duty cycle
-            FTGC,   8,      // fan target (duty) cycle
+            FRDC,   8,      // 0x2E: fan read duty cycle
+            FTGC,   8,      // 0x2F: fan target (duty) cycle
             PLTP,   8,
             Offset (0x32),
             DTMP,   8,
-            // ...
+        // ...
         }
     }
 }
