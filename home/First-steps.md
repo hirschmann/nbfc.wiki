@@ -10,7 +10,6 @@ The various settings are explained here: [[Structure of a NBFC config file]]
 
 ## Linux
 
-1. Update your mono-complete package using this recomendations: http://www.mono-project.com/download/
 1. After you have built NBFC, copy the files from `nbfc/Linux/bin/ReleaseLinux/` to `/opt/nbfc/`
 1. To install the NBFC service, copy `nbfc/Linux/nbfc.service` and `nbfc/Linux/nbfc-sleep.service` into `/etc/systemd/system/`
 1. To enable and start the service, open a terminal and type `systemctl enable nbfc --now`

@@ -27,3 +27,5 @@ Make sure the Mono runtime + development tools are installed on your machine (De
 
 To build the solution, run the `build.sh` script (which is included in the cloned repo).  
 The result can be found at `nbfc/Linux/bin/ReleaseLinux`.
+
+In case you encounter build errors, try to update the Mono runtime, either via your distro's package manager, or following these instructions: http://www.mono-project.com/download/
