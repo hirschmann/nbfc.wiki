@@ -20,7 +20,7 @@ If there is no config for your notebook, there is still the chance, that the con
 No, I can't - sorry.  
 But you can try to create a config yourself.  
 
-This might help you: [[Structure of a NBFC config file]]
+This might help you: [[How to create a NBFC config]]
 ***
 
 #### Is there a way to reset my notebook if something went wrong?
