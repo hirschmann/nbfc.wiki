@@ -26,6 +26,6 @@ If the build was successful there should be a setup file (NbfcBootstrapper.exe) 
 Make sure the Mono runtime + development tools are installed on your machine (Debian based distros: _mono-complete_, Arch based distros: _mono_).
 
 To build the solution, run the `build.sh` script (which is included in the cloned repo).  
-The result can be found at `nbfc/Linux/bin/ReleaseLinux`.
+The result can be found at `nbfc/Linux/bin/Release`.
 
 In case you encounter build errors, try to update the Mono runtime, either via your distro's package manager, or following these instructions: http://www.mono-project.com/download/
