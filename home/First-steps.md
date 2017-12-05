@@ -13,7 +13,7 @@ The various settings are explained here: [[Structure of a NBFC config file]]
 1. After you have built NBFC, copy the files from `nbfc/Linux/bin/ReleaseLinux/` to `/opt/nbfc/`
 1. To install the NBFC service, copy `nbfc/Linux/nbfc.service` and `nbfc/Linux/nbfc-sleep.service` into `/etc/systemd/system/`
 1. To enable and start the service, open a terminal and type `systemctl enable nbfc --now`
-1. _(optional)_ Add `/opt/nbfc/` to PATH, so you can call _nbfc.exe_ from anywhere
+1. _(optional)_ Add `/opt/nbfc/` to PATH, so you can call `nbfc` from anywhere
 1. Select a config: `nbfc config --apply "name of a config file without extension"`
 
 The NBFC service will start automatically. You can use the [[NBFC CLI (nbfc.exe)|Command line interface]] to control it.  
