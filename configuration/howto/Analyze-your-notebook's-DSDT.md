@@ -5,7 +5,7 @@ In this chapter I will show you how to disassemble and analyze the DSDT.
 Downloading http://rweverything.com/
 Appendix: Read & Write Everything
 
-First, please download this [[ RWEverything|http://rweverything.com/]]. Install it, and then open `ACPI Tables` icon, open the DSDT tab.
+First, please download this [[ RWEverything|http://rweverything.com/]]. Install it, and then open `ACPI Tables` icon, open the DSDT tab, and then navigate to the end half of the page.
 You will see a bunch of ASL code (see [ACPI specifications](http://uefi.org/specifications), ch. 19 and [ACPICA documentation](https://acpica.org/documentation)).  
 It might look cryptic, but even if you've never heard of ASL before you can still try to get some information out of it.
 
