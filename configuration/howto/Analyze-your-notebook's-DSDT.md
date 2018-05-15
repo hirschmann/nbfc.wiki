@@ -3,10 +3,11 @@ It contains useful information about your notebook's hardware, including the EC.
 
 In this chapter I will show you how to disassemble and analyze the DSDT.
 First, please download this [[DSDT editor|/bin/DSDTEditor.zip]] (requires Java). Unzip it, start it and then disassemble the DSDT (File --> extract DSDT, may take up to a minute).
-You will see a bunch of ASL code (see [ACPI specifications](http://uefi.org/specifications), ch. 19 and [ACPICA documentation](https://acpica.org/documentation)).  
+In case the DSDT editor is not able to disassemble the DSDT, you can also give [RWEverything](http://rweverything.com/) a try (APCI Tables --> DSDT).
+You will see a bunch of ASL code (see [ACPI specifications](http://uefi.org/specifications), ch. 19 and [ACPICA documentation](https://acpica.org/documentation)).
 It might look cryptic, but even if you've never heard of ASL before you can still try to get some information out of it.
 
-To show you what you have to search for, let's take a look at these excerpts from my notebook's DSDT.  
+To show you what you have to search for, let's take a look at these excerpts from my notebook's DSDT.
 I omitted (for our purposes) irrelevant code and added some comments:
 
 [//comment]: # (use js syntax highlighting for asl, because it looks best on github)
@@ -87,7 +88,7 @@ Method (GFRM, 0, Serialized)
 }
 ```
 
-This method shows us that _FRDC_ holds the fan speed value (and how to convert this value into RPM which is currently not supported by NBFC).  
+This method shows us that _FRDC_ holds the fan speed value (and how to convert this value into RPM which is currently not supported by NBFC).
 I repeated this procedure for some more registers which looked interesting and this is what I found out so far:
 
 - [[ReadRegister|Basic-fan-configuration#readregister]]: FRDC is at 0x2E = 46 (decimal)
