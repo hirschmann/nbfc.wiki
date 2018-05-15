@@ -2,10 +2,7 @@ The Differentiated System Description Table (DSDT) is part of the [Advanced Conf
 It contains useful information about your notebook's hardware, including the EC.
 
 In this chapter I will show you how to disassemble and analyze the DSDT.
-Downloading http://rweverything.com/
-Appendix: Read & Write Everything
-
-First, please download this [[ RWEverything|http://rweverything.com/]]. Install it, and then open `ACPI Tables` icon, open the DSDT tab, and then navigate to the end half of the page.
+First, please download this [[DSDT editor|/bin/DSDTEditor.zip]] (requires Java). Unzip it, start it and then disassemble the DSDT (File --> extract DSDT, may take up to a minute).
 You will see a bunch of ASL code (see [ACPI specifications](http://uefi.org/specifications), ch. 19 and [ACPICA documentation](https://acpica.org/documentation)).  
 It might look cryptic, but even if you've never heard of ASL before you can still try to get some information out of it.
 
