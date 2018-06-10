@@ -29,3 +29,21 @@ To build the solution, run the `build.sh` script (which is included in the clone
 The result can be found at `nbfc/Linux/bin/Release`.
 
 In case you encounter build errors, try to update the Mono runtime, either via your distro's package manager, or following these instructions: http://www.mono-project.com/download/
+
+### Build on Linux via Docker
+If you cannot build _nbfc_ with your local _mono_ installation for some reason or you don't want to install _mono_ locally, it might be a good option to build it via docker:
+
+1. First, you need to install docker on your computer (see the [official documentation](https://docs.docker.com/install/)).
+
+2. Clone the _nbfc_ repository (as described [here](https://github.com/hirschmann/nbfc/wiki/How-to-build-NBFC)).
+```
+    $ git clone --depth 1 https://github.com/hirschmann/nbfc.git /tmp/nbfc
+    $ cd /tmp/nbfc
+```
+
+3. Start mono docker image.
+```
+    $ docker run -it -v $(pwd):/nbfc mono:latest bash
+```
+This pulls and runs the latest mono docker image with the current _nbfc_ directory mounted into the container. Then, once the shell of the docker container opens, change to the mounted _nbfc_ directory using `cd /nbfc/` and build by executing `./build.sh`.
+After building _nbfc_ finished, exit the shell via `exit` and check your local directory for content in _./Linux/bin/Release/_
