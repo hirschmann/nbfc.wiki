@@ -10,6 +10,24 @@ The various settings are explained here: [[Structure of a NBFC config file]]
 
 ## Linux
 
+### Prerequisites
+
+NBFC uses Mono for .NET support on Linux, so you will need to install Mono's runtime and development materials.
+
+#### Ubuntu
+
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
+echo "deb http://download.mono-project.com/repo/debian wheezy main" | sudo tee /etc/apt/sources.list.d/mono-xamarin.list
+sudo apt-get update
+
+#### Fedora / CentOS / RHEL / Scientific Linux
+
+For 2018 and later versions, use:
+sudo dnf install mono mono-devel
+
+For older versions, use:
+sudo yum install mono mono-devel
+
 1. After you have built NBFC, copy the files from `nbfc/Linux/bin/ReleaseLinux/` to `/opt/nbfc/`
 1. To install the NBFC service, copy `nbfc/Linux/nbfc.service` and `nbfc/Linux/nbfc-sleep.service` into `/etc/systemd/system/`
 1. To enable and start the service, open a terminal and type `systemctl enable nbfc --now`
