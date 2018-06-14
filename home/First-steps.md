@@ -28,6 +28,15 @@ sudo dnf install mono mono-devel
 For older versions, use:
 sudo yum install mono mono-devel
 
+**IMPORTANT**
+Recent RedHat/Fedora family operating systems have significantly locked down the way signing certificates are managed, and this will break part of the build script if it is run without superuser privileges.  Since running an entire build "sudo" is a good way to find hell without a map, you should do this instead, prior to building:
+
+sudo cert-sync /etc/pki/tls/certs/ca-bundle.crt
+
+### Building
+
+Simply run ./build.sh to build 
+
 1. After you have built NBFC, copy the files from `nbfc/Linux/bin/ReleaseLinux/` to `/opt/nbfc/`
 1. To install the NBFC service, copy `nbfc/Linux/nbfc.service` and `nbfc/Linux/nbfc-sleep.service` into `/etc/systemd/system/`
 1. To enable and start the service, open a terminal and type `systemctl enable nbfc --now`
