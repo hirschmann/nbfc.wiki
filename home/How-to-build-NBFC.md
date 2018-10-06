@@ -26,15 +26,6 @@ If the build was successful there should be a setup file (NbfcBootstrapper.exe) 
 ## Build on Linux
 
 Make sure the Mono runtime + development tools are installed on your machine (Debian based distros: _mono-complete_, Arch based distros: _mono_). 
-
-_NB:_ on Ubuntu 18.04, the standard package _mono-complete_ is too old to build NBFC; you need to install the package from the the [Mono project page](https://www.mono-project.com/download/stable/), as follows:
-```
-sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
-echo "deb https://download.mono-project.com/repo/ubuntu stable-bionic main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
-sudo apt update
-sudo apt install mono-complete
-```
-
 To build the solution, run the `build.sh` script (which is included in the cloned repo).  
 The result can be found at `nbfc/Linux/bin/Release`.
 
