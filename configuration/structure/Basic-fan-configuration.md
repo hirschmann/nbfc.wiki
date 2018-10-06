@@ -69,6 +69,7 @@ Will be ignored if [[IndependentReadMinMaxValues|Basic-fan-configuration#indepen
 ***
 
 #### MaxSpeedValueRead
+
 The value which corresponds to the highest possible fan speed.  
 Must be an integer between 0 and 255 (or 0 and 65535 if [[ReadWriteWords|Basic-configuration#readwritewords]] is _true_).  
 Will be ignored if [[IndependentReadMinMaxValues|Basic-fan-configuration#independentreadminmaxvalues]] is _false_.

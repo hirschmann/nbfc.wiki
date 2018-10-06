@@ -32,6 +32,7 @@ NBFC will select the next lower threshold as soon as the temperature falls below
 Must be an integer (unit: degree Celsius).
 <br>
 <br>
+
 ## Example
 
 Let's say you want to achieve the following behavior:
