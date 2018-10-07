@@ -2,7 +2,7 @@ If you want to build NBFC from source, the first thing you have to do is to down
 You can easily clone the NBFC repository via git.
 
 If you want to build the latest version of NBFC, you don't have to clone the whole repository, but only the latest revision:  
-`git clone --depth 1 https://github.com/hirschmann/nbfc.git`
+`git clone https://github.com/hirschmann/nbfc.git`
 
 If you want to build a specific version of NBFC, first clone the whole repository:  
 `git clone https://github.com/hirschmann/nbfc.git`  
