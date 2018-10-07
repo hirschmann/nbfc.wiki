@@ -65,7 +65,7 @@ If you cannot build _nbfc_ with your local _mono_ installation for some reason o
 2. Clone the _nbfc_ repository (as described [here](https://github.com/hirschmann/nbfc/wiki/How-to-build-NBFC)):
 
 ```bash
-git clone --depth 1 https://github.com/hirschmann/nbfc.git nbfc
+git clone https://github.com/hirschmann/nbfc.git nbfc
 ```
 
 3. Start mono docker image:
