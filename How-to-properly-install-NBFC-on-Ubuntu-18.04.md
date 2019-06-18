@@ -63,8 +63,8 @@ $ sudo cp -rf nbfc/Linux/bin/Release/ /opt/nbfc/
 ### 8. Copy `nbfc/Linux/nbfc.service` and `nbfc/Linux/nbfc-sleep.service` into `/etc/systemd/system/`
 
 ```
-$ sudo cp nbfc/Linux/nbfc.service /opt/nbfc/
-$ sudo cp nbfc/Linux/nbfc-sleep.service /opt/nbfc/
+$ sudo cp nbfc/Linux/nbfc.service /etc/systemd/system/
+$ sudo cp nbfc/Linux/nbfc-sleep.service /etc/systemd/system/
 ```
 
 ### 9. To enable and start the service:
