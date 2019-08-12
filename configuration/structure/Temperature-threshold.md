@@ -82,8 +82,8 @@ The FanSpeed-values, as well as the UpThreshold-values except the first one need
 
 ### But what do the DownThreshold-values do?
 
-The answer is simple: They define the temperature at which NBFC steps down to the previous TemperatureThreshold. By setting an appropriate UpThreshold, you can prevent the fan control logic from permanently switching back and forth between two TemperatureThresholds, which would be quite annoying.  
-It is recommended to set the UpThreshold to a value below the previous TemperatureThreshold's UpThreshold.
+The answer is simple: They define the temperature at which NBFC steps down to the previous TemperatureThreshold. By setting an appropriate DownThreshold, you can prevent the fan control logic from permanently switching back and forth between two TemperatureThresholds, which would be quite annoying.  
+It is recommended to set the DownThreshold to a value below the previous TemperatureThreshold's UpThreshold.
 
 Now that you know how DownThresholds work, it should be easy to understand why the **first** TemperatureThreshold's DownThreshold is 0: Since there is no previous TemperatureThreshold which could be selected the DownThreshold is useless and will be ignored (0 is just a default value). Also, the UpThreshold is insignificant because NBFC will always select the threshold with the lowest UpThreshold if there is no better TemperatureThreshold to be found.
 
