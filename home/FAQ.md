@@ -4,6 +4,7 @@
 * [[Are there any known incompatibilities with NBFC?|faq#are-there-any-known-incompatibilities-with-nbfc]]  
 * [[Why does NBFC stop working when I start a game?|faq#why-does-nbfc-stop-working-when-i-start-a-game]]  
 * [[Can I get notified when a new version of NBFC is released?|faq#can-i-get-notified-when-a-new-version-of-nbfc-is-released]]
+* [[Is it possible to use different profiles for charging and battery mode?|faq#Is-it-possible-to-use-different-profiles-for-charging-and-battery-mode]]
 
 <br>
 
@@ -51,4 +52,9 @@ Currently there is no solution to this problem :(
 #### Can I get notified when a new version of NBFC is released?
 
 Yes, you can subscribe to the [[releases feed|https://github.com/hirschmann/nbfc/releases.atom]].
+***
+
+#### Is it possible to use different profiles for charging and battery mode?
+
+Yes, have a look at [Power Event Provider](https://github.com/hirschmann/powereventprovider#using-events-as-scheduled-task-triggers)
 ***
