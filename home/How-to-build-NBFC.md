@@ -1,23 +1,23 @@
 If you want to build NBFC from source, the first thing you have to do is to download the source code.
-You can easily clone the NBFC repository via git.
-
-If you want to build the latest version of NBFC, you don't have to clone the whole repository, but only the latest revision:  
+You can easily clone the NBFC repository via git:  
 `git clone https://github.com/hirschmann/nbfc.git`
 
-If you want to build a specific version of NBFC, first clone the whole repository:  
-`git clone https://github.com/hirschmann/nbfc.git`  
-Then check out the version you want to build:
+Then, check out the stable branch if you want to build the latest stable version:  
+`git checkout stable`
 
-- To build the latest stable version: `git checkout stable`
-- To build the latest beta version: `git checkout beta`
+If you want to build the latest beta, check out the beta branch:  
+`git checkout beta`
 
-If you aren't familiar with git you can download the latest revision of the source code as .zip file on github.
+If you want to build a specific version of NBFC, check out one of the versions listed at the [tags page](https://github.com/hirschmann/nbfc/tags), e.g.:  
+`git checkout 1.6-beta1`
+
+If you aren't familiar with git you can download the source code for any version of NBFC from the [releases page](https://github.com/hirschmann/nbfc/releases).
 
 ## Build on Windows
 
 Make sure these packages are installed on your machine:
 
-- [Visual Studio 2017 (Community)](https://www.visualstudio.com/downloads/)
+- [Visual Studio 2019 (Community)](https://www.visualstudio.com/downloads/)
 - [WiX Toolset v3.11](http://wixtoolset.org/releases/)
 
 To build the solution, run the `build.ps1` script (which is included in the cloned repo) via Windows Powershell.  
@@ -62,7 +62,7 @@ Recent RedHat/Fedora family operating systems have significantly locked down the
 If you cannot build _nbfc_ with your local _mono_ installation for some reason or you don't want to install _mono_ locally, it might be a good option to build it via docker:
 
 1. First, you need to install docker on your computer (see the [official documentation](https://docs.docker.com/install/))
-2. Clone the _nbfc_ repository (as described [here](https://github.com/hirschmann/nbfc/wiki/How-to-build-NBFC)):
+2. Clone the _nbfc_ repository:
 
 ```bash
 git clone https://github.com/hirschmann/nbfc.git nbfc
