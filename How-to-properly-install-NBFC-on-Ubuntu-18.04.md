@@ -80,17 +80,25 @@ $ cd Config
 $ ls
 ```
 
+You may also be able to get this information by using the following command:
+
+```
+mono nbfc.exe config --list
+```
+
+### 11. Go back to `/opt/nbfc/`
+
+```
+$ mono nbfc.exe config --apply 'Your config'
+```
+
 **EG**:
 
 ```
 $ mono nbfc.exe config --apply Asus\ ROG\ G751JL
 ```
 
-### 11. Go back to `/opt/nbfc/`
-
-```
-$ mono nbfc.exe config --apply 'Your config file'
-```
+> Note that the `nbfc.exe config` command expects the *name* of an available config, not the path to a file. Looking through the `Config` directory in step 11 is just a way to see the available configs.
 
 ### 12. Check it:
 
