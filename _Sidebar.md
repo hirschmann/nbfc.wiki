@@ -3,7 +3,7 @@
 - [[FAQ]]
 - [[First steps]]
 - [[How to build NBFC]]
-- [[Example - How to install NBFC on Ubuntu 18.04]]
+- [[How to install NBFC on Ubuntu 18.04]]
 - [[Files and directories overview]]
 
 ## Configuration

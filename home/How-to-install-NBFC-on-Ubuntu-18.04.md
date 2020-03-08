@@ -1,8 +1,5 @@
-# Example: How to install NBFC on Ubuntu 18.04
-
-During the installation process I encountered a lot of problems with incorrect
-installation of individual components. This solution will allow you
-to install NBFC correctly on Ubuntu 18.04.
+Currently, installing NBFC on Linux is not straight forward.
+This example shows you how to build and install NBFC on Ubuntu 18.04.
 
 ### 1. Install mono
 
@@ -29,48 +26,32 @@ git clone https://github.com/hirschmann/nbfc.git
 sudo mono nuget.exe restore
 ```
 
-### 4. Edit `/nbfc/build.sh` script and REMOVE all lines except
+### 4. Build NBFC
 
 ```bash
-sudo nano build.sh
-
-<---LEAVE THESE LINES--->
-
-#!/bin/bash
-
-# build solution
-xbuild /t:Clean /p:Configuration=ReleaseLinux NoteBookFanControl.sln
 xbuild /t:Build /p:Configuration=ReleaseLinux NoteBookFanControl.sln
-
-popd
 ```
 
-### 5. Run the edited build script
-
-```bash
-sudo sh build.sh
-```
-
-### 7. Copy the  build output files from `nbfc/Linux/bin/Release/` to `/opt/nbfc/`
+### 5. Copy the  build output files from `nbfc/Linux/bin/Release/` to `/opt/nbfc/`
 
 ```bash
 sudo cp -rf nbfc/Linux/bin/Release/ /opt/nbfc/
 ```
 
-### 8. Copy `nbfc/Linux/nbfc.service` and `nbfc/Linux/nbfc-sleep.service` into `/etc/systemd/system/`
+### 6. Copy `nbfc/Linux/nbfc.service` and `nbfc/Linux/nbfc-sleep.service` into `/etc/systemd/system/`
 
 ```bash
 sudo cp nbfc/Linux/nbfc.service /etc/systemd/system/
 sudo cp nbfc/Linux/nbfc-sleep.service /etc/systemd/system/
 ```
 
-### 9. Enable and start the service
+### 7. Enable and start the service
 
 ```bash
 sudo systemctl enable nbfc --now
 ```
 
-### 10. Find a config for your notebook
+### 8. Find a config for your notebook
 
 You can either let NBFC recommend configs for you:
 
@@ -91,7 +72,7 @@ cd /opt/nbfc/Configs
 ls
 ```
 
-### 11. Select a config
+### 9. Select a config
 
 Go back to `/opt/nbfc/` and run:
 
@@ -107,7 +88,7 @@ mono nbfc.exe config --apply 'Asus ROG G751JL'
 
 > Note that the `nbfc.exe config` command expects the *name* of an available config, not the path to a file. Looking through the `Config` directory in step 11 is just a way to see the available configs.
 
-### 12. Check if NBFC is working properly
+### 10. Check if NBFC is working properly
 
 ```bash
 mono nbfc.exe status -a
