@@ -38,10 +38,5 @@ NBFC normally uses `/dev/port`, which is not available with Secure Boot enabled.
 - Disabling Secure Boot.  
 You can do this at boot, by switching a parameter in the BIOS, depending on your computer.  
 
-- Enabling `ec_sys`.
-You can enable a kernel module which NBFC can use, by running these commands:
-```sh
-sudo sh -c "echo ec_sys >> /etc/modules-load.d/ec_sys.conf"
-sudo sh -c "echo 'options ec_sys write_support=1' >> /etc/modprobe.d/ec_sys-write-support.conf"
-sudo systemctl restart systemd-modules-load.service
-```
+- Enabling `acpi_ec`.  
+You can enable a kernel module which NBFC can use. You can find more instructions [here](https://github.com/MusiKid/acpi_ec).
