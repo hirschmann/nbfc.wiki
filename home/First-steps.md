@@ -38,5 +38,5 @@ NBFC normally uses `/dev/port`, which is not available with Secure Boot enabled.
 - Disabling Secure Boot.  
 You can do this at boot, by switching a parameter in the BIOS, depending on your computer.  
 
-- Enabling `acpi_ec`.  
-You can enable a kernel module which NBFC can use. You can find more instructions [here](https://github.com/MusiKid/acpi_ec).
+<!-- - Enabling `acpi_ec`.  
+You can enable a kernel module which NBFC can use. You can find more instructions [here](https://github.com/MusiKid/acpi_ec). -->
