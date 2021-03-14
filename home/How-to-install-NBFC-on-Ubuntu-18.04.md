@@ -1,5 +1,5 @@
 Currently, installing NBFC on Linux is not straight forward.
-This example shows you how to build and install NBFC on Ubuntu 18.04.
+This example shows you how to build and install NBFC on Ubuntu 18.04+.
 
 ### 1. Install mono
 
