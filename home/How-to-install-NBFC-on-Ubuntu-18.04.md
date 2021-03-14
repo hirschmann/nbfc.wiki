@@ -62,13 +62,13 @@ sudo systemctl enable nbfc --now
 You can either let NBFC recommend configs for you:
 
 ```bash
-mono nbfc.exe config --recommend
+mono /opt/nbfc/nbfc.exe config --recommend
 ```
 
 Or get a list of all the configs and find one by yourself:
 
 ```bash
-mono nbfc.exe config --list
+mono /opt/nbfc/nbfc.exe config --list
 ```
 
 If that doesn't work for some reason, you can instead check the NBFC Configs folder in and choose a file for your laptop:
@@ -83,13 +83,13 @@ ls
 Go back to `/opt/nbfc/` and run:
 
 ```bash
-mono nbfc.exe config --apply 'Your config'
+mono /opt/nbfc/nbfc.exe config --apply 'Your config'
 ```
 
 **e.g.**:
 
 ```bash
-mono nbfc.exe config --apply 'Asus ROG G751JL'
+mono /opt/nbfc/nbfc.exe config --apply 'Asus ROG G751JL'
 ```
 
 > Note that the `nbfc.exe config` command expects the *name* of an available config, not the path to a file. Looking through the `Config` directory in step 11 is just a way to see the available configs.
@@ -97,5 +97,5 @@ mono nbfc.exe config --apply 'Asus ROG G751JL'
 ### 10. Check if NBFC is working properly
 
 ```bash
-mono nbfc.exe status -a
+mono /opt/nbfc/nbfc.exe status -a
 ```
