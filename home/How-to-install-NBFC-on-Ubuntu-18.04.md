@@ -18,8 +18,8 @@ git clone https://github.com/hirschmann/nbfc.git
 
 # use latest stable version
 cd nbfc
-run git pull origin stable 
-run git checkout origin/stable
+git pull origin stable 
+git checkout origin/stable
 ```
 
 ### 3. Manually download `nuget.exe` and paste to nbfc (latest stable)
