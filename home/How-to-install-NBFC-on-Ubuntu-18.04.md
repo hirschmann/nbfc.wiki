@@ -83,16 +83,18 @@ ls
 Go back to `/opt/nbfc/` and run:
 
 ```bash
-mono /opt/nbfc/nbfc.exe config --apply 'Your config'
+sudo mono /opt/nbfc/nbfc.exe config --apply 'Your config'
 ```
 
 **e.g.**:
 
 ```bash
-mono /opt/nbfc/nbfc.exe config --apply 'Asus ROG G751JL'
+sudo mono /opt/nbfc/nbfc.exe config --apply 'Asus ROG G751JL'
 ```
 
 > Note that the `nbfc.exe config` command expects the *name* of an available config, not the path to a file. Looking through the `Config` directory in step 11 is just a way to see the available configs.
+
+If you get a "Could not acquire EC lock" error, try disabling secure boot in the bios. 
 
 ### 10. Check if NBFC is working properly
 
