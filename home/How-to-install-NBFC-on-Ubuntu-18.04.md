@@ -41,14 +41,14 @@ xbuild /t:Build /p:Configuration=ReleaseLinux NoteBookFanControl.sln
 ### 5. Copy the  build output files from `nbfc/Linux/bin/Release/` to `/opt/nbfc/`
 
 ```bash
-sudo cp -rf nbfc/Linux/bin/Release/ /opt/nbfc/
+sudo cp -rf Linux/bin/Release/ /opt/nbfc/
 ```
 
-### 6. Copy `nbfc/Linux/nbfc.service` and `nbfc/Linux/nbfc-sleep.service` into `/etc/systemd/system/`
+### 6. Copy `Linux/nbfc.service` and `Linux/nbfc-sleep.service` into `/etc/systemd/system/`
 
 ```bash
-sudo cp nbfc/Linux/nbfc.service /etc/systemd/system/
-sudo cp nbfc/Linux/nbfc-sleep.service /etc/systemd/system/
+sudo cp Linux/nbfc.service /etc/systemd/system/
+sudo cp Linux/nbfc-sleep.service /etc/systemd/system/
 ```
 
 ### 7. Enable and start the service
