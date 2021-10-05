@@ -21,7 +21,7 @@ sudo apt install git
 git clone --depth 1 https://github.com/hirschmann/nbfc.git ~/Downloads/nbfc
 # Build NBFC
 sudo mkdir /opt/nbfc
-sudo cp -r ~/Downloads/nbfc/Linux/bin/Release /opt/nbfc/
+sudo cp -r ~/Downloads/nbfc/Linux/bin/Release/* /opt/nbfc/
 sudo cp ~/Downloads/nbfc/Linux/{nbfc.service,nbfc-sleep.service} /etc/systemd/system/
 sudo systemctl enable nbfc --now
 cd /opt/nbfc
