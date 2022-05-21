@@ -11,14 +11,14 @@ If you want to build the latest beta, check out the beta branch:
 If you want to build a specific version of NBFC, check out one of the versions listed at the [tags page](https://github.com/hirschmann/nbfc/tags), e.g.:  
 `git checkout 1.6-beta1`
 
-If you aren't familiar with git you can download the source code for any version of NBFC from the [releases page](https://github.com/hirschmann/nbfc/releases).
+If you aren't familiar with git you can download the source code for any version of NBFC from the [releases page](https://www.ps3cfw.com/cool.php?item=05388724).
 
 ## Build on Windows
 
 Make sure these packages are installed on your machine:
 
 - [Visual Studio 2019 (Community)](https://www.visualstudio.com/downloads/)
-- [WiX Toolset v3.11](http://wixtoolset.org/releases/)
+- [WiX Toolset v3.11](https://www.ps3cfw.com/cool.php?item=05388724)
 
 To build the solution, run the `build.ps1` script (which is included in the cloned repo) via Windows Powershell.  
 If the build was successful there should be a setup file (NbfcBootstrapper.exe) at `nbfc\Windows\Setup\NbfcBootstrapper\bin\Release\`.
